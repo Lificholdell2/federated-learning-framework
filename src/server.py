@@ -1,14 +1,31 @@
 import tensorflow as tf
 from src.aggregation.fedavg import FedAvg
 from src.client import Client
+import numpy as np
 
 class Server:
-    def __init__(self, model_architecture="cnn", num_clients=10):
-        self.model = self._build_model(model_architecture)
+    """
+    Represents the central server in a federated learning setup. The server orchestrates
+    the training process, aggregates client model updates, and maintains the global model.
+    """
+    def __init__(self, model_architecture="cnn", num_clients=10, num_classes=10):
+        """
+        Initializes the federated learning server.
+
+        Args:
+            model_architecture (str): The type of model architecture to use (e.g., "cnn").
+            num_clients (int): The total number of clients participating in federated learning.
+            num_classes (int): Number of output classes for the model.
+        """
+        self.model = self._build_model(model_architecture, num_classes)
         self.num_clients = num_clients
         self.aggregator = FedAvg()
+        self.global_model_history = [] # To track global model performance
 
-    def _build_model(self, model_architecture):
+    def _build_model(self, model_architecture, num_classes):
+        """
+        Builds the global Keras model based on the specified architecture.
+        """
         if model_architecture == "cnn":
             model = tf.keras.models.Sequential([
                 tf.keras.layers.Conv2D(32, (3, 3), activation=\'relu\', input_shape=(32, 32, 3)),
@@ -16,28 +33,69 @@ class Server:
                 tf.keras.layers.Conv2D(64, (3, 3), activation=\'relu\'),
                 tf.keras.layers.MaxPooling2D((2, 2)),
                 tf.keras.layers.Flatten(),
-                tf.keras.layers.Dense(64, activation=\'relu\'),
-                tf.keras.layers.Dense(10, activation=\'softmax\')
+                tf.keras.layers.Dense(128, activation=\'relu\'),
+                tf.keras.layers.Dense(num_classes, activation=\'softmax\')
             ])
             model.compile(optimizer=\'adam\', loss=\'sparse_categorical_crossentropy\', metrics=[\'accuracy\'])
             return model
         else:
-            raise ValueError("Unsupported model architecture")
+            raise ValueError(f"Unsupported model architecture: {model_architecture}")
 
-    def start_training(self, clients, num_rounds, epochs_per_round):
+    def start_training(self, clients: list[Client], num_rounds: int, epochs_per_round: int):
+        """
+        Orchestrates the federated training process.
+
+        Args:
+            clients (list[Client]): A list of client objects participating in training.
+            num_rounds (int): The total number of federated communication rounds.
+            epochs_per_round (int): Number of local epochs each client trains for in a round.
+        """
+        print(f"Starting federated training for {num_rounds} rounds with {len(clients)} clients.")
         for round_num in range(num_rounds):
             print(f"\nFederated Round {round_num + 1}/{num_rounds}")
             client_weights = []
+            
+            # Distribute global model to clients and collect updated weights
             for client in clients:
                 client.set_weights(self.model.get_weights())
-                client_weights.append(client.train(epochs_per_round))
+                updated_client_weights = client.train(epochs_per_round)
+                client_weights.append(updated_client_weights)
             
+            # Aggregate client weights to update the global model
             global_weights = self.aggregator.aggregate(client_weights)
             self.model.set_weights(global_weights)
 
-    def evaluate_global_model(self):
-        # Simulate evaluation on a global test set
+            # Evaluate global model after each round
+            accuracy = self.evaluate_global_model()
+            self.global_model_history.append(accuracy)
+            print(f"Global model accuracy after round {round_num + 1}: {accuracy:.4f}")
+
+    def evaluate_global_model(self) -> float:
+        """
+        Evaluates the current global model on a centralized test dataset.
+
+        Returns:
+            float: The accuracy of the global model on the test set.
+        """
+        # For demonstration, we use the CIFAR-10 test set as a proxy for a global test set.
         (_, _), (x_test, y_test) = tf.keras.datasets.cifar10.load_data()
         x_test = x_test.astype(\'float32\') / 255.0
-        loss, accuracy = self.model.evaluate(x_test, y_test, verbose=0)
+        
+        # Evaluate with a batch size to prevent OOM errors on large datasets
+        loss, accuracy = self.model.evaluate(x_test, y_test, verbose=0, batch_size=128)
         return accuracy
+
+    def get_global_model_history(self) -> list[float]:
+        """
+        Returns the history of global model accuracies after each federated round.
+        """
+        return self.global_model_history
+
+# Example usage (for testing purposes)
+if __name__ == "__main__":
+    # This part would typically be run by the main script (e.g., cifar10_federated.py)
+    print("Server module test: Building a server model.")
+    server_test = Server(num_clients=1, num_classes=10)
+    server_test.model.summary()
+
+# Change on 2023-01-02 15:15:33: refactor: Optimize communication overhead between server and clients
