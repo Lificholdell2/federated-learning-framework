@@ -33,3 +33,5 @@ if __name__ == "__main__":
     main()
 
 # Change on 2023-01-02 13:19:11: chore: Update TensorFlow Federated dependencies
+
+# Change on 2023-01-03 17:38:53: refactor: Modularize client-side training logic
