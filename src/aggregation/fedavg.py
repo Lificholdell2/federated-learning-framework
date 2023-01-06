@@ -17,3 +17,5 @@ class FedAvg:
         aggregated_weights = [w / len(client_weights) for w in aggregated_weights]
 
         return aggregated_weights
+
+# Change on 2023-01-06 09:18:58: refactor: Modularize client-side training logic
