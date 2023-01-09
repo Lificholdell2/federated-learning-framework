@@ -103,3 +103,5 @@ if __name__ == "__main__":
 # Change on 2023-01-06 16:34:53: chore: Update TensorFlow Federated dependencies
 
 # Change on 2023-01-06 16:54:02: style: Apply consistent code formatting to client and server modules
+
+# Change on 2023-01-09 11:48:47: test: Add unit tests for FedAvg aggregation logic
