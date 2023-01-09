@@ -19,3 +19,5 @@ class FedAvg:
         return aggregated_weights
 
 # Change on 2023-01-06 09:18:58: refactor: Modularize client-side training logic
+
+# Change on 2023-01-09 15:14:52: docs: Provide detailed examples for custom model integration
