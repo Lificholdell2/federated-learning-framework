@@ -1,14 +1,31 @@
 import tensorflow as tf
+import numpy as np
 
 class Client:
-    def __init__(self, client_id, data_path, model_architecture="cnn"):
+    """
+    Represents a client in a federated learning setup. Each client holds its own local data
+    and trains a local model, then sends its updated weights to the server.
+    """
+    def __init__(self, client_id, data_path, model_architecture="cnn", num_classes=10):
+        """
+        Initializes a federated learning client.
+
+        Args:
+            client_id (int): Unique identifier for the client.
+            data_path (str): Path or identifier for the client's local data.
+            model_architecture (str): The type of model architecture to use (e.g., "cnn").
+            num_classes (int): Number of output classes for the model.
+        """
         self.client_id = client_id
         self.data_path = data_path
+        self.num_classes = num_classes
         self.model = self._build_model(model_architecture)
         self.dataset = self._load_data(data_path)
 
     def _build_model(self, model_architecture):
-        # Simple CNN for demonstration
+        """
+        Builds the Keras model based on the specified architecture.
+        """
         if model_architecture == "cnn":
             model = tf.keras.models.Sequential([
                 tf.keras.layers.Conv2D(32, (3, 3), activation=\'relu\', input_shape=(32, 32, 3)),
@@ -16,34 +33,80 @@ class Client:
                 tf.keras.layers.Conv2D(64, (3, 3), activation=\'relu\'),
                 tf.keras.layers.MaxPooling2D((2, 2)),
                 tf.keras.layers.Flatten(),
-                tf.keras.layers.Dense(64, activation=\'relu\'),
-                tf.keras.layers.Dense(10, activation=\'softmax\')
+                tf.keras.layers.Dense(128, activation=\'relu\'),
+                tf.keras.layers.Dense(self.num_classes, activation=\'softmax\')
             ])
             model.compile(optimizer=\'adam\', loss=\'sparse_categorical_crossentropy\', metrics=[\'accuracy\'])
             return model
         else:
-            raise ValueError("Unsupported model architecture")
+            raise ValueError(f"Unsupported model architecture: {model_architecture}")
 
     def _load_data(self, data_path):
-        # Simulate loading data for each client
-        # In a real scenario, this would load actual client-specific data
+        """
+        Simulates loading and preprocessing local data for the client.
+        In a real application, this would load actual client-specific data from `data_path`.
+        """
+        # For demonstration, we'll use CIFAR-10 and simulate data partitioning.
         (x_train, y_train), _ = tf.keras.datasets.cifar10.load_data()
-        # Distribute data among clients (simplified for example)
-        shard_size = len(x_train) // 10 # Assuming 10 clients
+        
+        # Simple data partitioning: each client gets a shard of the data
+        # Assuming 10 clients for this example
+        total_samples = len(x_train)
+        shard_size = total_samples // 10 # Distribute data among 10 clients
         start_idx = self.client_id * shard_size
         end_idx = (self.client_id + 1) * shard_size
+
         x_train_client = x_train[start_idx:end_idx]
         y_train_client = y_train[start_idx:end_idx]
 
+        # Preprocess data
         x_train_client = x_train_client.astype(\'float32\') / 255.0
-        return tf.data.Dataset.from_tensor_slices((x_train_client, y_train_client)).batch(32)
+        
+        # Create a TensorFlow Dataset
+        dataset = tf.data.Dataset.from_tensor_slices((x_train_client, y_train_client))
+        dataset = dataset.shuffle(buffer_size=1024).batch(32).prefetch(tf.data.AUTOTUNE)
+        return dataset
 
-    def train(self, epochs):
+    def train(self, epochs: int) -> list[np.ndarray]:
+        """
+        Trains the client's local model on its data for a specified number of epochs.
+
+        Args:
+            epochs (int): Number of epochs to train for.
+
+        Returns:
+            list[np.ndarray]: The updated weights of the client's model.
+        """
+        print(f"Client {self.client_id}: Training for {epochs} epochs...")
         self.model.fit(self.dataset, epochs=epochs, verbose=0)
         return self.model.get_weights()
 
-    def get_weights(self):
+    def get_weights(self) -> list[np.ndarray]:
+        """
+        Returns the current weights of the client's model.
+        """
         return self.model.get_weights()
 
-    def set_weights(self, weights):
+    def set_weights(self, weights: list[np.ndarray]):
+        """
+        Sets the weights of the client's model.
+
+        Args:
+            weights (list[np.ndarray]): List of NumPy arrays representing the model weights.
+        """
         self.model.set_weights(weights)
+
+# Example usage (for testing purposes)
+if __name__ == "__main__":
+    # This part would typically be run by the server to simulate client behavior
+    client_0 = Client(client_id=0, data_path="data/client_0", num_classes=10)
+    print(f"Client 0 model summary:")
+    client_0.model.summary()
+    
+    initial_weights = client_0.get_weights()
+    print(f"Client 0 initial weights (first layer shape): {initial_weights[0].shape}")
+    
+    updated_weights = client_0.train(epochs=1)
+    print(f"Client 0 updated weights (first layer shape): {updated_weights[0].shape}")
+
+# Change on 2023-01-11 12:21:08: perf: Improve model training efficiency on client devices
