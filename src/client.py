@@ -110,3 +110,5 @@ if __name__ == "__main__":
     print(f"Client 0 updated weights (first layer shape): {updated_weights[0].shape}")
 
 # Change on 2023-01-11 12:21:08: perf: Improve model training efficiency on client devices
+
+# Change on 2023-01-13 12:26:59: chore: Update TensorFlow Federated dependencies
