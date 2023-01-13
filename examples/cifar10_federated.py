@@ -39,3 +39,5 @@ if __name__ == "__main__":
 # Change on 2023-01-11 17:17:09: docs: Provide detailed examples for custom model integration
 
 # Change on 2023-01-12 12:37:57: refactor: Modularize client-side training logic
+
+# Change on 2023-01-13 13:37:06: refactor: Modularize client-side training logic
