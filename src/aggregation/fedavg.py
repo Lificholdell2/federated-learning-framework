@@ -25,3 +25,5 @@ class FedAvg:
 # Change on 2023-01-10 15:46:06: feat: Implement secure aggregation for client updates
 
 # Change on 2023-01-11 10:11:45: refactor: Modularize client-side training logic
+
+# Change on 2023-01-13 12:50:02: refactor: Optimize communication overhead between server and clients
