@@ -29,3 +29,5 @@ class FedAvg:
 # Change on 2023-01-13 12:50:02: refactor: Optimize communication overhead between server and clients
 
 # Change on 2023-01-17 14:08:24: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2023-01-20 09:17:01: docs: Clarify federated averaging algorithm in README
