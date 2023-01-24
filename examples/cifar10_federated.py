@@ -41,3 +41,5 @@ if __name__ == "__main__":
 # Change on 2023-01-12 12:37:57: refactor: Modularize client-side training logic
 
 # Change on 2023-01-13 13:37:06: refactor: Modularize client-side training logic
+
+# Change on 2023-01-24 17:47:55: fix: Resolve data leakage issue in client data loading
