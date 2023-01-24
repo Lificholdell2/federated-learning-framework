@@ -31,3 +31,5 @@ class FedAvg:
 # Change on 2023-01-17 14:08:24: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2023-01-20 09:17:01: docs: Clarify federated averaging algorithm in README
+
+# Change on 2023-01-24 14:40:40: test: Add unit tests for FedAvg aggregation logic
