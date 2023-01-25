@@ -119,3 +119,5 @@ if __name__ == "__main__":
 # Change on 2023-01-16 10:12:29: docs: Provide detailed examples for custom model integration
 
 # Change on 2023-01-20 10:45:52: chore: Update TensorFlow Federated dependencies
+
+# Change on 2023-01-25 13:29:42: docs: Clarify federated averaging algorithm in README
