@@ -118,3 +118,5 @@ if __name__ == "__main__":
 # Change on 2023-01-25 12:03:03: build: Configure CI/CD for federated learning simulations
 
 # Change on 2023-01-26 14:59:01: fix: Correct synchronization issues in federated rounds
+
+# Change on 2023-02-01 14:26:57: refactor: Modularize client-side training logic
