@@ -49,3 +49,5 @@ if __name__ == "__main__":
 # Change on 2023-01-26 10:12:46: perf: Improve model training efficiency on client devices
 
 # Change on 2023-01-30 13:41:40: docs: Clarify federated averaging algorithm in README
+
+# Change on 2023-02-02 11:49:34: perf: Improve model training efficiency on client devices
