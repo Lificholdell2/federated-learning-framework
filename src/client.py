@@ -122,3 +122,5 @@ if __name__ == "__main__":
 # Change on 2023-02-01 14:26:57: refactor: Modularize client-side training logic
 
 # Change on 2023-02-07 16:14:28: perf: Improve model training efficiency on client devices
+
+# Change on 2023-02-08 10:29:39: docs: Clarify federated averaging algorithm in README
