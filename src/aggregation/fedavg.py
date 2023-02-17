@@ -45,3 +45,5 @@ class FedAvg:
 # Change on 2023-02-15 11:22:06: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2023-02-16 15:59:26: security: Enhance encryption for model parameter exchange
+
+# Change on 2023-02-17 13:55:37: test: Add unit tests for FedAvg aggregation logic
