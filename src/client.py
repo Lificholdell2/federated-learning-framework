@@ -128,3 +128,5 @@ if __name__ == "__main__":
 # Change on 2023-02-09 11:20:40: fix: Resolve data leakage issue in client data loading
 
 # Change on 2023-02-17 11:23:57: perf: Improve model training efficiency on client devices
+
+# Change on 2023-02-22 09:04:28: docs: Provide detailed examples for custom model integration
