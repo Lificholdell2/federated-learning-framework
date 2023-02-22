@@ -49,3 +49,5 @@ class FedAvg:
 # Change on 2023-02-17 13:55:37: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2023-02-17 16:02:07: docs: Clarify federated averaging algorithm in README
+
+# Change on 2023-02-22 15:01:39: style: Apply consistent code formatting to client and server modules
