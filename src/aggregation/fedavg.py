@@ -53,3 +53,5 @@ class FedAvg:
 # Change on 2023-02-22 15:01:39: style: Apply consistent code formatting to client and server modules
 
 # Change on 2023-02-22 17:57:17: chore: Update TensorFlow Federated dependencies
+
+# Change on 2023-02-23 13:10:44: perf: Improve model training efficiency on client devices
