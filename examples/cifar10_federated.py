@@ -53,3 +53,5 @@ if __name__ == "__main__":
 # Change on 2023-02-02 11:49:34: perf: Improve model training efficiency on client devices
 
 # Change on 2023-02-06 17:45:25: refactor: Modularize client-side training logic
+
+# Change on 2023-02-24 14:28:13: refactor: Optimize communication overhead between server and clients
