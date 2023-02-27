@@ -130,3 +130,5 @@ if __name__ == "__main__":
 # Change on 2023-02-17 11:23:57: perf: Improve model training efficiency on client devices
 
 # Change on 2023-02-22 09:04:28: docs: Provide detailed examples for custom model integration
+
+# Change on 2023-02-27 13:33:22: refactor: Optimize communication overhead between server and clients
