@@ -61,3 +61,5 @@ if __name__ == "__main__":
 # Change on 2023-02-28 09:33:35: refactor: Modularize client-side training logic
 
 # Change on 2023-02-28 09:14:39: docs: Clarify federated averaging algorithm in README
+
+# Change on 2023-03-01 09:42:52: feat: Implement secure aggregation for client updates
