@@ -57,3 +57,5 @@ class FedAvg:
 # Change on 2023-02-23 13:10:44: perf: Improve model training efficiency on client devices
 
 # Change on 2023-02-23 12:39:24: refactor: Modularize client-side training logic
+
+# Change on 2023-03-06 14:29:42: feat: Introduce differential privacy mechanisms for client data
