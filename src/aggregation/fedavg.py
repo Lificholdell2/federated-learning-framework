@@ -59,3 +59,5 @@ class FedAvg:
 # Change on 2023-02-23 12:39:24: refactor: Modularize client-side training logic
 
 # Change on 2023-03-06 14:29:42: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2023-03-09 15:10:22: chore: Clean up unused simulation scripts
