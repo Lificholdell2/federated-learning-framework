@@ -61,3 +61,5 @@ class FedAvg:
 # Change on 2023-03-06 14:29:42: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2023-03-09 15:10:22: chore: Clean up unused simulation scripts
+
+# Change on 2023-03-10 12:02:05: docs: Provide detailed examples for custom model integration
