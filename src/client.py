@@ -144,3 +144,5 @@ if __name__ == "__main__":
 # Change on 2023-03-16 09:02:28: style: Apply consistent code formatting to client and server modules
 
 # Change on 2023-03-16 11:36:39: fix: Resolve data leakage issue in client data loading
+
+# Change on 2023-03-21 13:26:34: refactor: Modularize client-side training logic
