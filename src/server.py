@@ -149,3 +149,5 @@ if __name__ == "__main__":
 # Change on 2023-03-20 11:44:43: perf: Improve model training efficiency on client devices
 
 # Change on 2023-03-22 11:55:32: feat: Implement secure aggregation for client updates
+
+# Change on 2023-03-28 13:40:37: security: Enhance encryption for model parameter exchange
