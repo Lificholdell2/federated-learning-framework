@@ -67,3 +67,5 @@ class FedAvg:
 # Change on 2023-03-14 14:17:27: chore: Clean up unused simulation scripts
 
 # Change on 2023-03-22 11:48:43: security: Enhance encryption for model parameter exchange
+
+# Change on 2023-03-28 11:07:53: chore: Clean up unused simulation scripts
