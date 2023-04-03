@@ -157,3 +157,5 @@ if __name__ == "__main__":
 # Change on 2023-03-30 14:33:40: docs: Clarify federated averaging algorithm in README
 
 # Change on 2023-04-03 13:46:05: chore: Clean up unused simulation scripts
+
+# Change on 2023-04-03 17:06:48: docs: Provide detailed examples for custom model integration
