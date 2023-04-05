@@ -77,3 +77,5 @@ if __name__ == "__main__":
 # Change on 2023-03-31 16:33:39: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2023-04-03 16:29:35: docs: Clarify federated averaging algorithm in README
+
+# Change on 2023-04-05 12:36:02: perf: Improve model training efficiency on client devices
