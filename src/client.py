@@ -158,3 +158,5 @@ if __name__ == "__main__":
 # Change on 2023-03-29 09:45:43: style: Apply consistent code formatting to client and server modules
 
 # Change on 2023-03-31 09:42:50: chore: Update TensorFlow Federated dependencies
+
+# Change on 2023-04-06 12:39:34: perf: Improve model training efficiency on client devices
