@@ -163,3 +163,5 @@ if __name__ == "__main__":
 # Change on 2023-04-05 12:18:17: docs: Clarify federated averaging algorithm in README
 
 # Change on 2023-04-05 15:01:50: feat: Implement secure aggregation for client updates
+
+# Change on 2023-04-07 10:22:20: fix: Correct synchronization issues in federated rounds
