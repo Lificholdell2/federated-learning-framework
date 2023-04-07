@@ -79,3 +79,5 @@ if __name__ == "__main__":
 # Change on 2023-04-03 16:29:35: docs: Clarify federated averaging algorithm in README
 
 # Change on 2023-04-05 12:36:02: perf: Improve model training efficiency on client devices
+
+# Change on 2023-04-07 14:42:15: chore: Update TensorFlow Federated dependencies
