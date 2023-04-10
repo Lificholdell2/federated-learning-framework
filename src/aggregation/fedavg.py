@@ -71,3 +71,5 @@ class FedAvg:
 # Change on 2023-03-28 11:07:53: chore: Clean up unused simulation scripts
 
 # Change on 2023-04-06 09:27:16: refactor: Optimize communication overhead between server and clients
+
+# Change on 2023-04-10 17:35:17: style: Apply consistent code formatting to client and server modules
