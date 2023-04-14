@@ -73,3 +73,5 @@ class FedAvg:
 # Change on 2023-04-06 09:27:16: refactor: Optimize communication overhead between server and clients
 
 # Change on 2023-04-10 17:35:17: style: Apply consistent code formatting to client and server modules
+
+# Change on 2023-04-14 10:32:10: fix: Correct synchronization issues in federated rounds
