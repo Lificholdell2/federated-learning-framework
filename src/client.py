@@ -162,3 +162,5 @@ if __name__ == "__main__":
 # Change on 2023-04-06 12:39:34: perf: Improve model training efficiency on client devices
 
 # Change on 2023-04-06 12:04:01: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2023-04-14 17:11:26: refactor: Optimize communication overhead between server and clients
