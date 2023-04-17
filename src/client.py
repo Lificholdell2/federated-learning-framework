@@ -166,3 +166,5 @@ if __name__ == "__main__":
 # Change on 2023-04-14 17:11:26: refactor: Optimize communication overhead between server and clients
 
 # Change on 2023-04-17 16:29:33: refactor: Optimize communication overhead between server and clients
+
+# Change on 2023-04-17 12:58:09: perf: Improve model training efficiency on client devices
