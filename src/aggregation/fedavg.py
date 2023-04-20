@@ -75,3 +75,5 @@ class FedAvg:
 # Change on 2023-04-10 17:35:17: style: Apply consistent code formatting to client and server modules
 
 # Change on 2023-04-14 10:32:10: fix: Correct synchronization issues in federated rounds
+
+# Change on 2023-04-20 14:08:23: feat: Introduce differential privacy mechanisms for client data
