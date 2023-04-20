@@ -77,3 +77,5 @@ class FedAvg:
 # Change on 2023-04-14 10:32:10: fix: Correct synchronization issues in federated rounds
 
 # Change on 2023-04-20 14:08:23: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2023-04-20 10:10:54: docs: Clarify federated averaging algorithm in README
