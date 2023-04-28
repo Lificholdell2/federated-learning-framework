@@ -79,3 +79,5 @@ class FedAvg:
 # Change on 2023-04-20 14:08:23: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2023-04-20 10:10:54: docs: Clarify federated averaging algorithm in README
+
+# Change on 2023-04-28 10:44:41: chore: Clean up unused simulation scripts
