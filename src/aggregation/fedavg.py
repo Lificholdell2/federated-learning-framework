@@ -81,3 +81,5 @@ class FedAvg:
 # Change on 2023-04-20 10:10:54: docs: Clarify federated averaging algorithm in README
 
 # Change on 2023-04-28 10:44:41: chore: Clean up unused simulation scripts
+
+# Change on 2023-05-01 11:47:21: fix: Correct synchronization issues in federated rounds
