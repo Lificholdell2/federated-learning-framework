@@ -172,3 +172,5 @@ if __name__ == "__main__":
 # Change on 2023-05-01 17:13:23: refactor: Modularize client-side training logic
 
 # Change on 2023-05-04 12:01:07: refactor: Optimize communication overhead between server and clients
+
+# Change on 2023-05-08 10:37:22: build: Configure CI/CD for federated learning simulations
