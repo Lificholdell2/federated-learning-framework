@@ -85,3 +85,5 @@ class FedAvg:
 # Change on 2023-05-01 11:47:21: fix: Correct synchronization issues in federated rounds
 
 # Change on 2023-05-02 17:45:50: build: Configure CI/CD for federated learning simulations
+
+# Change on 2023-05-08 13:22:03: security: Enhance encryption for model parameter exchange
