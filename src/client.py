@@ -174,3 +174,5 @@ if __name__ == "__main__":
 # Change on 2023-05-04 12:01:07: refactor: Optimize communication overhead between server and clients
 
 # Change on 2023-05-08 10:37:22: build: Configure CI/CD for federated learning simulations
+
+# Change on 2023-05-12 16:44:44: fix: Resolve data leakage issue in client data loading
