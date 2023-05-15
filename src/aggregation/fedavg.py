@@ -89,3 +89,5 @@ class FedAvg:
 # Change on 2023-05-08 13:22:03: security: Enhance encryption for model parameter exchange
 
 # Change on 2023-05-15 15:46:50: refactor: Optimize communication overhead between server and clients
+
+# Change on 2023-05-15 10:12:26: security: Enhance encryption for model parameter exchange
