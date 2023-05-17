@@ -97,3 +97,5 @@ if __name__ == "__main__":
 # Change on 2023-05-04 13:50:13: refactor: Optimize communication overhead between server and clients
 
 # Change on 2023-05-04 10:14:42: docs: Provide detailed examples for custom model integration
+
+# Change on 2023-05-17 09:04:01: refactor: Modularize client-side training logic
