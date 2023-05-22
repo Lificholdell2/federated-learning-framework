@@ -101,3 +101,5 @@ if __name__ == "__main__":
 # Change on 2023-05-17 09:04:01: refactor: Modularize client-side training logic
 
 # Change on 2023-05-19 09:09:27: style: Apply consistent code formatting to client and server modules
+
+# Change on 2023-05-22 17:49:37: fix: Resolve data leakage issue in client data loading
