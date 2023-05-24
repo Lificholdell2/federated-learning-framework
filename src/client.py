@@ -180,3 +180,5 @@ if __name__ == "__main__":
 # Change on 2023-05-15 12:40:13: feat: Implement secure aggregation for client updates
 
 # Change on 2023-05-17 14:46:12: test: Add unit tests for FedAvg aggregation logic
+
+# Change on 2023-05-24 17:25:02: feat: Introduce differential privacy mechanisms for client data
