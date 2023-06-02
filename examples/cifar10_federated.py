@@ -107,3 +107,5 @@ if __name__ == "__main__":
 # Change on 2023-05-24 14:14:46: chore: Update TensorFlow Federated dependencies
 
 # Change on 2023-05-31 10:21:43: test: Add unit tests for FedAvg aggregation logic
+
+# Change on 2023-06-02 16:49:31: feat: Introduce differential privacy mechanisms for client data
