@@ -95,3 +95,5 @@ class FedAvg:
 # Change on 2023-05-25 14:32:00: chore: Update TensorFlow Federated dependencies
 
 # Change on 2023-05-31 10:52:39: build: Configure CI/CD for federated learning simulations
+
+# Change on 2023-06-05 14:20:48: perf: Improve model training efficiency on client devices
