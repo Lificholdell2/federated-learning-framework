@@ -97,3 +97,5 @@ class FedAvg:
 # Change on 2023-05-31 10:52:39: build: Configure CI/CD for federated learning simulations
 
 # Change on 2023-06-05 14:20:48: perf: Improve model training efficiency on client devices
+
+# Change on 2023-06-07 16:21:30: chore: Clean up unused simulation scripts
