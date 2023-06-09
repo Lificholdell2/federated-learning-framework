@@ -191,3 +191,5 @@ if __name__ == "__main__":
 # Change on 2023-05-25 12:49:10: style: Apply consistent code formatting to client and server modules
 
 # Change on 2023-06-05 11:34:26: refactor: Optimize communication overhead between server and clients
+
+# Change on 2023-06-09 17:31:40: chore: Update TensorFlow Federated dependencies
