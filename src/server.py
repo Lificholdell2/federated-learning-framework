@@ -195,3 +195,5 @@ if __name__ == "__main__":
 # Change on 2023-06-09 17:31:40: chore: Update TensorFlow Federated dependencies
 
 # Change on 2023-06-14 12:42:56: fix: Resolve data leakage issue in client data loading
+
+# Change on 2023-06-15 16:53:51: chore: Clean up unused simulation scripts
