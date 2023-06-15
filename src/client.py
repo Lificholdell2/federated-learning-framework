@@ -188,3 +188,5 @@ if __name__ == "__main__":
 # Change on 2023-06-01 13:05:38: refactor: Modularize client-side training logic
 
 # Change on 2023-06-05 16:08:49: chore: Clean up unused simulation scripts
+
+# Change on 2023-06-15 14:05:36: refactor: Modularize client-side training logic
