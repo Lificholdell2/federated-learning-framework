@@ -99,3 +99,5 @@ class FedAvg:
 # Change on 2023-06-05 14:20:48: perf: Improve model training efficiency on client devices
 
 # Change on 2023-06-07 16:21:30: chore: Clean up unused simulation scripts
+
+# Change on 2023-06-16 13:41:31: perf: Improve model training efficiency on client devices
