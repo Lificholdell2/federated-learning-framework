@@ -190,3 +190,5 @@ if __name__ == "__main__":
 # Change on 2023-06-05 16:08:49: chore: Clean up unused simulation scripts
 
 # Change on 2023-06-15 14:05:36: refactor: Modularize client-side training logic
+
+# Change on 2023-06-20 17:48:01: build: Configure CI/CD for federated learning simulations
