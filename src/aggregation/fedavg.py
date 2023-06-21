@@ -103,3 +103,5 @@ class FedAvg:
 # Change on 2023-06-16 13:41:31: perf: Improve model training efficiency on client devices
 
 # Change on 2023-06-20 15:20:01: docs: Clarify federated averaging algorithm in README
+
+# Change on 2023-06-21 14:49:51: feat: Implement secure aggregation for client updates
