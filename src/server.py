@@ -199,3 +199,5 @@ if __name__ == "__main__":
 # Change on 2023-06-15 16:53:51: chore: Clean up unused simulation scripts
 
 # Change on 2023-06-16 16:38:28: docs: Clarify federated averaging algorithm in README
+
+# Change on 2023-06-28 15:43:11: refactor: Modularize client-side training logic
