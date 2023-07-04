@@ -196,3 +196,5 @@ if __name__ == "__main__":
 # Change on 2023-06-21 17:16:33: chore: Clean up unused simulation scripts
 
 # Change on 2023-06-21 13:48:41: refactor: Modularize client-side training logic
+
+# Change on 2023-07-04 15:52:15: chore: Update TensorFlow Federated dependencies
