@@ -203,3 +203,5 @@ if __name__ == "__main__":
 # Change on 2023-06-28 15:43:11: refactor: Modularize client-side training logic
 
 # Change on 2023-07-04 11:06:51: chore: Update TensorFlow Federated dependencies
+
+# Change on 2023-07-04 12:17:23: style: Apply consistent code formatting to client and server modules
