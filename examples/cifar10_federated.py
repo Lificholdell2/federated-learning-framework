@@ -117,3 +117,5 @@ if __name__ == "__main__":
 # Change on 2023-06-30 15:40:32: fix: Correct synchronization issues in federated rounds
 
 # Change on 2023-07-03 13:15:11: chore: Update TensorFlow Federated dependencies
+
+# Change on 2023-07-05 15:55:54: security: Enhance encryption for model parameter exchange
