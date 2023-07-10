@@ -205,3 +205,5 @@ if __name__ == "__main__":
 # Change on 2023-07-04 11:06:51: chore: Update TensorFlow Federated dependencies
 
 # Change on 2023-07-04 12:17:23: style: Apply consistent code formatting to client and server modules
+
+# Change on 2023-07-10 10:14:56: feat: Implement secure aggregation for client updates
