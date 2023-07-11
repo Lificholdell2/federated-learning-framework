@@ -119,3 +119,5 @@ if __name__ == "__main__":
 # Change on 2023-07-03 13:15:11: chore: Update TensorFlow Federated dependencies
 
 # Change on 2023-07-05 15:55:54: security: Enhance encryption for model parameter exchange
+
+# Change on 2023-07-11 15:07:04: test: Add unit tests for FedAvg aggregation logic
