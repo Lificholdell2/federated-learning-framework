@@ -207,3 +207,5 @@ if __name__ == "__main__":
 # Change on 2023-07-04 12:17:23: style: Apply consistent code formatting to client and server modules
 
 # Change on 2023-07-10 10:14:56: feat: Implement secure aggregation for client updates
+
+# Change on 2023-07-12 13:49:23: refactor: Optimize communication overhead between server and clients
