@@ -213,3 +213,5 @@ if __name__ == "__main__":
 # Change on 2023-07-12 09:04:19: chore: Update TensorFlow Federated dependencies
 
 # Change on 2023-07-17 17:35:38: docs: Clarify federated averaging algorithm in README
+
+# Change on 2023-07-20 16:53:44: style: Apply consistent code formatting to client and server modules
