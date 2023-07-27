@@ -227,3 +227,5 @@ if __name__ == "__main__":
 # Change on 2023-07-25 14:52:01: docs: Clarify federated averaging algorithm in README
 
 # Change on 2023-07-27 15:04:02: docs: Clarify federated averaging algorithm in README
+
+# Change on 2023-07-27 11:17:13: docs: Clarify federated averaging algorithm in README
