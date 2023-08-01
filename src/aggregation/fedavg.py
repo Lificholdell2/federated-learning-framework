@@ -123,3 +123,5 @@ class FedAvg:
 # Change on 2023-07-25 17:02:12: feat: Implement secure aggregation for client updates
 
 # Change on 2023-07-28 10:16:38: docs: Clarify federated averaging algorithm in README
+
+# Change on 2023-08-01 10:16:57: docs: Provide detailed examples for custom model integration
