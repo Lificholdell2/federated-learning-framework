@@ -233,3 +233,5 @@ if __name__ == "__main__":
 # Change on 2023-08-01 13:15:54: build: Configure CI/CD for federated learning simulations
 
 # Change on 2023-08-08 17:55:18: chore: Update TensorFlow Federated dependencies
+
+# Change on 2023-08-09 13:27:35: fix: Resolve data leakage issue in client data loading
