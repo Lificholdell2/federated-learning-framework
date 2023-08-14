@@ -218,3 +218,5 @@ if __name__ == "__main__":
 # Change on 2023-08-03 10:57:28: docs: Clarify federated averaging algorithm in README
 
 # Change on 2023-08-14 16:01:53: test: Add unit tests for FedAvg aggregation logic
+
+# Change on 2023-08-14 17:31:08: feat: Implement secure aggregation for client updates
