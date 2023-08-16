@@ -131,3 +131,5 @@ class FedAvg:
 # Change on 2023-08-04 16:37:24: refactor: Optimize communication overhead between server and clients
 
 # Change on 2023-08-08 17:40:11: refactor: Optimize communication overhead between server and clients
+
+# Change on 2023-08-16 11:43:52: build: Configure CI/CD for federated learning simulations
