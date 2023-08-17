@@ -125,3 +125,5 @@ if __name__ == "__main__":
 # Change on 2023-07-28 16:26:55: perf: Improve model training efficiency on client devices
 
 # Change on 2023-08-17 11:27:15: style: Apply consistent code formatting to client and server modules
+
+# Change on 2023-08-17 14:25:57: chore: Clean up unused simulation scripts
