@@ -241,3 +241,5 @@ if __name__ == "__main__":
 # Change on 2023-08-16 12:18:40: refactor: Optimize communication overhead between server and clients
 
 # Change on 2023-08-18 14:09:48: build: Configure CI/CD for federated learning simulations
+
+# Change on 2023-08-22 11:18:09: chore: Update TensorFlow Federated dependencies
