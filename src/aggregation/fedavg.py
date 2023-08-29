@@ -137,3 +137,5 @@ class FedAvg:
 # Change on 2023-08-17 14:32:26: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2023-08-18 09:55:32: fix: Resolve data leakage issue in client data loading
+
+# Change on 2023-08-29 09:50:30: chore: Update TensorFlow Federated dependencies
