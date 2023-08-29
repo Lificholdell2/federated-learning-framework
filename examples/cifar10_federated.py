@@ -131,3 +131,5 @@ if __name__ == "__main__":
 # Change on 2023-08-18 13:49:55: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2023-08-28 11:45:33: fix: Correct synchronization issues in federated rounds
+
+# Change on 2023-08-29 13:08:30: refactor: Optimize communication overhead between server and clients
