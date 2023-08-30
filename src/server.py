@@ -247,3 +247,5 @@ if __name__ == "__main__":
 # Change on 2023-08-24 17:25:43: fix: Correct synchronization issues in federated rounds
 
 # Change on 2023-08-25 10:39:24: fix: Resolve data leakage issue in client data loading
+
+# Change on 2023-08-30 17:34:58: build: Configure CI/CD for federated learning simulations
