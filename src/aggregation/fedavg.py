@@ -139,3 +139,5 @@ class FedAvg:
 # Change on 2023-08-18 09:55:32: fix: Resolve data leakage issue in client data loading
 
 # Change on 2023-08-29 09:50:30: chore: Update TensorFlow Federated dependencies
+
+# Change on 2023-08-30 13:41:49: chore: Update TensorFlow Federated dependencies
