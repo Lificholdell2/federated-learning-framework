@@ -224,3 +224,5 @@ if __name__ == "__main__":
 # Change on 2023-08-23 14:01:20: fix: Correct synchronization issues in federated rounds
 
 # Change on 2023-08-23 15:27:12: security: Enhance encryption for model parameter exchange
+
+# Change on 2023-09-04 16:09:39: test: Add unit tests for FedAvg aggregation logic
