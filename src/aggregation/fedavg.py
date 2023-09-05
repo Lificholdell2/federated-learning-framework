@@ -143,3 +143,5 @@ class FedAvg:
 # Change on 2023-08-30 13:41:49: chore: Update TensorFlow Federated dependencies
 
 # Change on 2023-09-04 15:01:59: docs: Clarify federated averaging algorithm in README
+
+# Change on 2023-09-05 09:37:50: test: Add unit tests for FedAvg aggregation logic
