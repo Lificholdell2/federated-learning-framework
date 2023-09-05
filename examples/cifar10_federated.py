@@ -133,3 +133,5 @@ if __name__ == "__main__":
 # Change on 2023-08-28 11:45:33: fix: Correct synchronization issues in federated rounds
 
 # Change on 2023-08-29 13:08:30: refactor: Optimize communication overhead between server and clients
+
+# Change on 2023-09-05 11:47:35: style: Apply consistent code formatting to client and server modules
