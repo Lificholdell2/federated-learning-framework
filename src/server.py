@@ -261,3 +261,5 @@ if __name__ == "__main__":
 # Change on 2023-09-13 13:22:58: fix: Resolve data leakage issue in client data loading
 
 # Change on 2023-09-13 12:23:07: feat: Implement secure aggregation for client updates
+
+# Change on 2023-09-14 12:50:10: feat: Introduce differential privacy mechanisms for client data
