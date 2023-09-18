@@ -238,3 +238,5 @@ if __name__ == "__main__":
 # Change on 2023-09-14 10:52:52: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2023-09-14 11:31:26: chore: Update TensorFlow Federated dependencies
+
+# Change on 2023-09-18 15:49:34: docs: Clarify federated averaging algorithm in README
