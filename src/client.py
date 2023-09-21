@@ -242,3 +242,5 @@ if __name__ == "__main__":
 # Change on 2023-09-18 15:49:34: docs: Clarify federated averaging algorithm in README
 
 # Change on 2023-09-21 10:04:34: build: Configure CI/CD for federated learning simulations
+
+# Change on 2023-09-21 13:19:44: style: Apply consistent code formatting to client and server modules
