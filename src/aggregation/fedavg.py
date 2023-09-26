@@ -147,3 +147,5 @@ class FedAvg:
 # Change on 2023-09-05 09:37:50: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2023-09-25 12:36:25: docs: Provide detailed examples for custom model integration
+
+# Change on 2023-09-26 15:27:31: perf: Improve model training efficiency on client devices
