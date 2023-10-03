@@ -151,3 +151,5 @@ class FedAvg:
 # Change on 2023-09-26 15:27:31: perf: Improve model training efficiency on client devices
 
 # Change on 2023-09-29 10:28:19: docs: Provide detailed examples for custom model integration
+
+# Change on 2023-10-03 14:30:37: perf: Improve model training efficiency on client devices
