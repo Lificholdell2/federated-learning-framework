@@ -250,3 +250,5 @@ if __name__ == "__main__":
 # Change on 2023-09-26 11:31:57: feat: Implement secure aggregation for client updates
 
 # Change on 2023-10-03 11:20:33: perf: Improve model training efficiency on client devices
+
+# Change on 2023-10-04 13:47:12: chore: Clean up unused simulation scripts
