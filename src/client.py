@@ -260,3 +260,5 @@ if __name__ == "__main__":
 # Change on 2023-10-11 17:46:05: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2023-10-12 13:30:36: feat: Implement secure aggregation for client updates
+
+# Change on 2023-10-13 11:43:44: refactor: Modularize client-side training logic
