@@ -157,3 +157,5 @@ class FedAvg:
 # Change on 2023-10-06 16:20:46: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2023-10-10 10:54:35: style: Apply consistent code formatting to client and server modules
+
+# Change on 2023-10-13 16:01:08: chore: Update TensorFlow Federated dependencies
