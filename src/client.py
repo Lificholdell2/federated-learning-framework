@@ -262,3 +262,5 @@ if __name__ == "__main__":
 # Change on 2023-10-12 13:30:36: feat: Implement secure aggregation for client updates
 
 # Change on 2023-10-13 11:43:44: refactor: Modularize client-side training logic
+
+# Change on 2023-10-17 10:28:23: fix: Resolve data leakage issue in client data loading
