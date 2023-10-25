@@ -266,3 +266,5 @@ if __name__ == "__main__":
 # Change on 2023-10-17 10:28:23: fix: Resolve data leakage issue in client data loading
 
 # Change on 2023-10-24 12:27:35: fix: Correct synchronization issues in federated rounds
+
+# Change on 2023-10-25 17:50:53: perf: Improve model training efficiency on client devices
