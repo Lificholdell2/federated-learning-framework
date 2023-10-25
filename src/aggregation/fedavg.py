@@ -165,3 +165,5 @@ class FedAvg:
 # Change on 2023-10-17 09:15:25: style: Apply consistent code formatting to client and server modules
 
 # Change on 2023-10-24 13:02:19: fix: Resolve data leakage issue in client data loading
+
+# Change on 2023-10-25 15:37:53: refactor: Modularize client-side training logic
