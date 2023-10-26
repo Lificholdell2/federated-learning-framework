@@ -147,3 +147,5 @@ if __name__ == "__main__":
 # Change on 2023-10-05 17:33:44: build: Configure CI/CD for federated learning simulations
 
 # Change on 2023-10-13 16:20:29: refactor: Optimize communication overhead between server and clients
+
+# Change on 2023-10-26 16:37:51: build: Configure CI/CD for federated learning simulations
