@@ -285,3 +285,5 @@ if __name__ == "__main__":
 # Change on 2023-10-24 17:37:33: fix: Correct synchronization issues in federated rounds
 
 # Change on 2023-10-30 12:14:56: chore: Update TensorFlow Federated dependencies
+
+# Change on 2023-10-30 13:17:52: docs: Clarify federated averaging algorithm in README
