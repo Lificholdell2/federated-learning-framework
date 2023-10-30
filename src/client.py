@@ -268,3 +268,5 @@ if __name__ == "__main__":
 # Change on 2023-10-24 12:27:35: fix: Correct synchronization issues in federated rounds
 
 # Change on 2023-10-25 17:50:53: perf: Improve model training efficiency on client devices
+
+# Change on 2023-10-30 09:50:11: docs: Clarify federated averaging algorithm in README
