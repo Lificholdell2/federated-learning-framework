@@ -283,3 +283,5 @@ if __name__ == "__main__":
 # Change on 2023-10-11 16:57:06: chore: Clean up unused simulation scripts
 
 # Change on 2023-10-24 17:37:33: fix: Correct synchronization issues in federated rounds
+
+# Change on 2023-10-30 12:14:56: chore: Update TensorFlow Federated dependencies
