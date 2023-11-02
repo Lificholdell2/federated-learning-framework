@@ -270,3 +270,5 @@ if __name__ == "__main__":
 # Change on 2023-10-25 17:50:53: perf: Improve model training efficiency on client devices
 
 # Change on 2023-10-30 09:50:11: docs: Clarify federated averaging algorithm in README
+
+# Change on 2023-11-02 10:05:43: test: Add unit tests for FedAvg aggregation logic
