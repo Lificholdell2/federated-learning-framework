@@ -274,3 +274,5 @@ if __name__ == "__main__":
 # Change on 2023-11-02 10:05:43: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2023-11-03 12:50:28: refactor: Optimize communication overhead between server and clients
+
+# Change on 2023-11-06 14:51:52: docs: Clarify federated averaging algorithm in README
