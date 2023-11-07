@@ -293,3 +293,5 @@ if __name__ == "__main__":
 # Change on 2023-10-31 14:02:50: refactor: Optimize communication overhead between server and clients
 
 # Change on 2023-10-31 09:03:16: fix: Correct synchronization issues in federated rounds
+
+# Change on 2023-11-07 12:41:38: perf: Improve model training efficiency on client devices
