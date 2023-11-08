@@ -276,3 +276,5 @@ if __name__ == "__main__":
 # Change on 2023-11-03 12:50:28: refactor: Optimize communication overhead between server and clients
 
 # Change on 2023-11-06 14:51:52: docs: Clarify federated averaging algorithm in README
+
+# Change on 2023-11-08 12:07:19: style: Apply consistent code formatting to client and server modules
