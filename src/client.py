@@ -282,3 +282,5 @@ if __name__ == "__main__":
 # Change on 2023-11-08 17:32:12: fix: Resolve data leakage issue in client data loading
 
 # Change on 2023-11-09 15:42:43: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2023-11-13 11:54:38: refactor: Modularize client-side training logic
