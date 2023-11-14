@@ -177,3 +177,5 @@ class FedAvg:
 # Change on 2023-11-13 14:16:37: refactor: Optimize communication overhead between server and clients
 
 # Change on 2023-11-13 10:19:57: feat: Implement secure aggregation for client updates
+
+# Change on 2023-11-14 13:47:19: chore: Update TensorFlow Federated dependencies
