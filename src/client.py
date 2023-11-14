@@ -284,3 +284,5 @@ if __name__ == "__main__":
 # Change on 2023-11-09 15:42:43: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2023-11-13 11:54:38: refactor: Modularize client-side training logic
+
+# Change on 2023-11-14 14:38:17: test: Add unit tests for FedAvg aggregation logic
