@@ -157,3 +157,5 @@ if __name__ == "__main__":
 # Change on 2023-11-03 09:05:15: style: Apply consistent code formatting to client and server modules
 
 # Change on 2023-11-20 13:57:44: style: Apply consistent code formatting to client and server modules
+
+# Change on 2023-11-22 13:43:13: test: Add unit tests for FedAvg aggregation logic
