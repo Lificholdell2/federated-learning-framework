@@ -301,3 +301,5 @@ if __name__ == "__main__":
 # Change on 2023-11-10 09:41:03: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2023-11-20 11:59:04: refactor: Optimize communication overhead between server and clients
+
+# Change on 2023-11-23 16:35:28: chore: Update TensorFlow Federated dependencies
