@@ -181,3 +181,5 @@ class FedAvg:
 # Change on 2023-11-14 13:47:19: chore: Update TensorFlow Federated dependencies
 
 # Change on 2023-11-20 12:03:40: docs: Provide detailed examples for custom model integration
+
+# Change on 2023-11-23 10:26:38: chore: Update TensorFlow Federated dependencies
