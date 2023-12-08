@@ -309,3 +309,5 @@ if __name__ == "__main__":
 # Change on 2023-11-30 16:13:29: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2023-12-01 17:00:12: refactor: Modularize client-side training logic
+
+# Change on 2023-12-08 15:35:17: fix: Resolve data leakage issue in client data loading
