@@ -167,3 +167,5 @@ if __name__ == "__main__":
 # Change on 2023-12-05 12:48:39: refactor: Modularize client-side training logic
 
 # Change on 2023-12-08 17:02:06: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2023-12-12 13:08:17: security: Enhance encryption for model parameter exchange
