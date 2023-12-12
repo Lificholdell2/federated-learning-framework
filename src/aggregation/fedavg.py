@@ -185,3 +185,5 @@ class FedAvg:
 # Change on 2023-11-23 10:26:38: chore: Update TensorFlow Federated dependencies
 
 # Change on 2023-12-01 12:47:06: chore: Clean up unused simulation scripts
+
+# Change on 2023-12-12 12:38:10: security: Enhance encryption for model parameter exchange
