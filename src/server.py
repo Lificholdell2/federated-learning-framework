@@ -313,3 +313,5 @@ if __name__ == "__main__":
 # Change on 2023-12-08 15:35:17: fix: Resolve data leakage issue in client data loading
 
 # Change on 2023-12-11 11:06:13: style: Apply consistent code formatting to client and server modules
+
+# Change on 2023-12-12 11:58:46: chore: Update TensorFlow Federated dependencies
