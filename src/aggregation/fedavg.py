@@ -187,3 +187,5 @@ class FedAvg:
 # Change on 2023-12-01 12:47:06: chore: Clean up unused simulation scripts
 
 # Change on 2023-12-12 12:38:10: security: Enhance encryption for model parameter exchange
+
+# Change on 2023-12-14 10:50:29: build: Configure CI/CD for federated learning simulations
