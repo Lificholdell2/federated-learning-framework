@@ -171,3 +171,5 @@ if __name__ == "__main__":
 # Change on 2023-12-12 13:08:17: security: Enhance encryption for model parameter exchange
 
 # Change on 2023-12-14 16:56:10: docs: Provide detailed examples for custom model integration
+
+# Change on 2023-12-18 17:14:21: docs: Clarify federated averaging algorithm in README
