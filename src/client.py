@@ -300,3 +300,5 @@ if __name__ == "__main__":
 # Change on 2023-12-11 16:43:35: refactor: Modularize client-side training logic
 
 # Change on 2023-12-20 11:52:19: refactor: Optimize communication overhead between server and clients
+
+# Change on 2023-12-22 17:52:40: style: Apply consistent code formatting to client and server modules
