@@ -302,3 +302,5 @@ if __name__ == "__main__":
 # Change on 2023-12-20 11:52:19: refactor: Optimize communication overhead between server and clients
 
 # Change on 2023-12-22 17:52:40: style: Apply consistent code formatting to client and server modules
+
+# Change on 2023-12-26 13:45:31: feat: Introduce differential privacy mechanisms for client data
