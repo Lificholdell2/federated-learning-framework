@@ -189,3 +189,5 @@ class FedAvg:
 # Change on 2023-12-12 12:38:10: security: Enhance encryption for model parameter exchange
 
 # Change on 2023-12-14 10:50:29: build: Configure CI/CD for federated learning simulations
+
+# Change on 2024-01-01 14:22:00: style: Apply consistent code formatting to client and server modules
