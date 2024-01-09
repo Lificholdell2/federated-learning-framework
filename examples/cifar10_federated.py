@@ -185,3 +185,5 @@ if __name__ == "__main__":
 # Change on 2023-12-25 16:09:17: security: Enhance encryption for model parameter exchange
 
 # Change on 2023-12-27 09:46:30: feat: Implement secure aggregation for client updates
+
+# Change on 2024-01-09 11:35:55: chore: Clean up unused simulation scripts
