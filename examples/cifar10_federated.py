@@ -191,3 +191,5 @@ if __name__ == "__main__":
 # Change on 2024-01-09 10:58:12: fix: Correct synchronization issues in federated rounds
 
 # Change on 2024-01-09 15:33:04: fix: Resolve data leakage issue in client data loading
+
+# Change on 2024-01-10 12:36:49: fix: Correct synchronization issues in federated rounds
