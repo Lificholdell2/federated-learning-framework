@@ -195,3 +195,5 @@ if __name__ == "__main__":
 # Change on 2024-01-10 12:36:49: fix: Correct synchronization issues in federated rounds
 
 # Change on 2024-01-10 09:32:35: refactor: Modularize client-side training logic
+
+# Change on 2024-01-12 13:15:16: docs: Clarify federated averaging algorithm in README
