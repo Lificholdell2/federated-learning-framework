@@ -308,3 +308,5 @@ if __name__ == "__main__":
 # Change on 2023-12-27 16:46:39: refactor: Modularize client-side training logic
 
 # Change on 2024-01-03 14:24:51: docs: Provide detailed examples for custom model integration
+
+# Change on 2024-01-12 11:27:22: build: Configure CI/CD for federated learning simulations
