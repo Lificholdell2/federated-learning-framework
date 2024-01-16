@@ -201,3 +201,5 @@ if __name__ == "__main__":
 # Change on 2024-01-15 16:59:50: chore: Clean up unused simulation scripts
 
 # Change on 2024-01-15 11:48:14: fix: Correct synchronization issues in federated rounds
+
+# Change on 2024-01-16 12:58:15: docs: Provide detailed examples for custom model integration
