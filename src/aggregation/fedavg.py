@@ -193,3 +193,5 @@ class FedAvg:
 # Change on 2024-01-01 14:22:00: style: Apply consistent code formatting to client and server modules
 
 # Change on 2024-01-04 17:59:51: test: Add unit tests for FedAvg aggregation logic
+
+# Change on 2024-01-16 17:32:46: chore: Update TensorFlow Federated dependencies
