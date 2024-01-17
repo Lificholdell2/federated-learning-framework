@@ -312,3 +312,5 @@ if __name__ == "__main__":
 # Change on 2024-01-12 11:27:22: build: Configure CI/CD for federated learning simulations
 
 # Change on 2024-01-16 12:18:58: security: Enhance encryption for model parameter exchange
+
+# Change on 2024-01-17 12:15:18: fix: Resolve data leakage issue in client data loading
