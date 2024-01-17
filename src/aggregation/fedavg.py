@@ -195,3 +195,5 @@ class FedAvg:
 # Change on 2024-01-04 17:59:51: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2024-01-16 17:32:46: chore: Update TensorFlow Federated dependencies
+
+# Change on 2024-01-17 10:34:38: docs: Provide detailed examples for custom model integration
