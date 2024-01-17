@@ -314,3 +314,5 @@ if __name__ == "__main__":
 # Change on 2024-01-16 12:18:58: security: Enhance encryption for model parameter exchange
 
 # Change on 2024-01-17 12:15:18: fix: Resolve data leakage issue in client data loading
+
+# Change on 2024-01-17 14:21:41: chore: Clean up unused simulation scripts
