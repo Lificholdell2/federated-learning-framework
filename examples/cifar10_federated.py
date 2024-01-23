@@ -203,3 +203,5 @@ if __name__ == "__main__":
 # Change on 2024-01-15 11:48:14: fix: Correct synchronization issues in federated rounds
 
 # Change on 2024-01-16 12:58:15: docs: Provide detailed examples for custom model integration
+
+# Change on 2024-01-23 09:03:42: test: Add unit tests for FedAvg aggregation logic
