@@ -199,3 +199,5 @@ class FedAvg:
 # Change on 2024-01-17 10:34:38: docs: Provide detailed examples for custom model integration
 
 # Change on 2024-01-23 15:01:49: security: Enhance encryption for model parameter exchange
+
+# Change on 2024-01-23 10:35:22: docs: Clarify federated averaging algorithm in README
