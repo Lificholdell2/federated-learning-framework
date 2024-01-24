@@ -201,3 +201,5 @@ class FedAvg:
 # Change on 2024-01-23 15:01:49: security: Enhance encryption for model parameter exchange
 
 # Change on 2024-01-23 10:35:22: docs: Clarify federated averaging algorithm in README
+
+# Change on 2024-01-24 14:12:13: fix: Correct synchronization issues in federated rounds
