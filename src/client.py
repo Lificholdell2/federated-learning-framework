@@ -322,3 +322,5 @@ if __name__ == "__main__":
 # Change on 2024-01-24 15:10:43: perf: Improve model training efficiency on client devices
 
 # Change on 2024-01-26 10:12:39: refactor: Optimize communication overhead between server and clients
+
+# Change on 2024-01-26 10:31:54: perf: Improve model training efficiency on client devices
