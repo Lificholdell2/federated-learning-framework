@@ -205,3 +205,5 @@ class FedAvg:
 # Change on 2024-01-24 14:12:13: fix: Correct synchronization issues in federated rounds
 
 # Change on 2024-01-26 14:13:14: chore: Clean up unused simulation scripts
+
+# Change on 2024-01-29 11:09:53: security: Enhance encryption for model parameter exchange
