@@ -205,3 +205,5 @@ if __name__ == "__main__":
 # Change on 2024-01-16 12:58:15: docs: Provide detailed examples for custom model integration
 
 # Change on 2024-01-23 09:03:42: test: Add unit tests for FedAvg aggregation logic
+
+# Change on 2024-01-31 11:26:34: style: Apply consistent code formatting to client and server modules
