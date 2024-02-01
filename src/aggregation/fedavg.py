@@ -209,3 +209,5 @@ class FedAvg:
 # Change on 2024-01-29 11:09:53: security: Enhance encryption for model parameter exchange
 
 # Change on 2024-01-31 14:21:25: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2024-02-01 14:40:38: refactor: Optimize communication overhead between server and clients
