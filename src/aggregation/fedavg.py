@@ -213,3 +213,5 @@ class FedAvg:
 # Change on 2024-02-01 14:40:38: refactor: Optimize communication overhead between server and clients
 
 # Change on 2024-02-01 16:42:11: refactor: Modularize client-side training logic
+
+# Change on 2024-02-05 14:18:51: feat: Introduce differential privacy mechanisms for client data
