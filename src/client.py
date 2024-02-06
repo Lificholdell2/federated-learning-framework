@@ -326,3 +326,5 @@ if __name__ == "__main__":
 # Change on 2024-01-26 10:31:54: perf: Improve model training efficiency on client devices
 
 # Change on 2024-01-29 09:47:21: chore: Clean up unused simulation scripts
+
+# Change on 2024-02-06 10:07:57: docs: Clarify federated averaging algorithm in README
