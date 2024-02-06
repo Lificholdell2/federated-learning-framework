@@ -215,3 +215,5 @@ class FedAvg:
 # Change on 2024-02-01 16:42:11: refactor: Modularize client-side training logic
 
 # Change on 2024-02-05 14:18:51: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2024-02-06 14:30:27: docs: Provide detailed examples for custom model integration
