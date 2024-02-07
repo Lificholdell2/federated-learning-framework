@@ -330,3 +330,5 @@ if __name__ == "__main__":
 # Change on 2024-02-06 10:07:57: docs: Clarify federated averaging algorithm in README
 
 # Change on 2024-02-07 11:26:58: chore: Update TensorFlow Federated dependencies
+
+# Change on 2024-02-07 09:41:38: build: Configure CI/CD for federated learning simulations
