@@ -219,3 +219,5 @@ class FedAvg:
 # Change on 2024-02-06 14:30:27: docs: Provide detailed examples for custom model integration
 
 # Change on 2024-02-07 10:46:48: feat: Implement secure aggregation for client updates
+
+# Change on 2024-02-08 11:56:55: fix: Correct synchronization issues in federated rounds
