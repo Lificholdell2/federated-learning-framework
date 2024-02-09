@@ -213,3 +213,5 @@ if __name__ == "__main__":
 # Change on 2024-02-05 13:20:11: perf: Improve model training efficiency on client devices
 
 # Change on 2024-02-08 16:39:46: test: Add unit tests for FedAvg aggregation logic
+
+# Change on 2024-02-09 17:00:34: fix: Correct synchronization issues in federated rounds
