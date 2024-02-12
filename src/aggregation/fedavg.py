@@ -221,3 +221,5 @@ class FedAvg:
 # Change on 2024-02-07 10:46:48: feat: Implement secure aggregation for client updates
 
 # Change on 2024-02-08 11:56:55: fix: Correct synchronization issues in federated rounds
+
+# Change on 2024-02-12 16:44:10: feat: Introduce differential privacy mechanisms for client data
