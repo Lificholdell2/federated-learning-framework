@@ -223,3 +223,5 @@ class FedAvg:
 # Change on 2024-02-08 11:56:55: fix: Correct synchronization issues in federated rounds
 
 # Change on 2024-02-12 16:44:10: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2024-02-13 11:50:07: chore: Clean up unused simulation scripts
