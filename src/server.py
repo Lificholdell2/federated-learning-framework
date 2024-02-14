@@ -339,3 +339,5 @@ if __name__ == "__main__":
 # Change on 2024-02-12 14:49:34: docs: Clarify federated averaging algorithm in README
 
 # Change on 2024-02-12 16:04:27: security: Enhance encryption for model parameter exchange
+
+# Change on 2024-02-14 09:20:35: perf: Improve model training efficiency on client devices
