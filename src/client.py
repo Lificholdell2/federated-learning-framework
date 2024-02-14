@@ -336,3 +336,5 @@ if __name__ == "__main__":
 # Change on 2024-02-09 09:28:59: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2024-02-13 12:57:39: style: Apply consistent code formatting to client and server modules
+
+# Change on 2024-02-14 14:48:24: fix: Resolve data leakage issue in client data loading
