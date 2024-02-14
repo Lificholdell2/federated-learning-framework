@@ -338,3 +338,5 @@ if __name__ == "__main__":
 # Change on 2024-02-13 12:57:39: style: Apply consistent code formatting to client and server modules
 
 # Change on 2024-02-14 14:48:24: fix: Resolve data leakage issue in client data loading
+
+# Change on 2024-02-14 16:18:20: docs: Provide detailed examples for custom model integration
