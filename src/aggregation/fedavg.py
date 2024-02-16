@@ -225,3 +225,5 @@ class FedAvg:
 # Change on 2024-02-12 16:44:10: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2024-02-13 11:50:07: chore: Clean up unused simulation scripts
+
+# Change on 2024-02-16 15:04:02: security: Enhance encryption for model parameter exchange
