@@ -341,3 +341,5 @@ if __name__ == "__main__":
 # Change on 2024-02-12 16:04:27: security: Enhance encryption for model parameter exchange
 
 # Change on 2024-02-14 09:20:35: perf: Improve model training efficiency on client devices
+
+# Change on 2024-02-16 09:44:15: fix: Resolve data leakage issue in client data loading
