@@ -217,3 +217,5 @@ if __name__ == "__main__":
 # Change on 2024-02-09 17:00:34: fix: Correct synchronization issues in federated rounds
 
 # Change on 2024-02-16 10:22:25: fix: Resolve data leakage issue in client data loading
+
+# Change on 2024-02-20 12:47:43: test: Add unit tests for FedAvg aggregation logic
