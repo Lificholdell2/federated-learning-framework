@@ -343,3 +343,5 @@ if __name__ == "__main__":
 # Change on 2024-02-14 09:20:35: perf: Improve model training efficiency on client devices
 
 # Change on 2024-02-16 09:44:15: fix: Resolve data leakage issue in client data loading
+
+# Change on 2024-02-20 15:33:10: chore: Update TensorFlow Federated dependencies
