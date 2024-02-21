@@ -345,3 +345,5 @@ if __name__ == "__main__":
 # Change on 2024-02-16 09:44:15: fix: Resolve data leakage issue in client data loading
 
 # Change on 2024-02-20 15:33:10: chore: Update TensorFlow Federated dependencies
+
+# Change on 2024-02-21 16:12:46: docs: Clarify federated averaging algorithm in README
