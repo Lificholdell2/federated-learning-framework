@@ -233,3 +233,5 @@ class FedAvg:
 # Change on 2024-02-28 09:05:51: fix: Resolve data leakage issue in client data loading
 
 # Change on 2024-02-28 16:04:08: perf: Improve model training efficiency on client devices
+
+# Change on 2024-03-01 15:19:27: chore: Update TensorFlow Federated dependencies
