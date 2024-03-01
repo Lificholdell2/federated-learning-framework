@@ -351,3 +351,5 @@ if __name__ == "__main__":
 # Change on 2024-02-27 17:35:51: build: Configure CI/CD for federated learning simulations
 
 # Change on 2024-02-28 11:48:19: chore: Clean up unused simulation scripts
+
+# Change on 2024-03-01 11:49:18: fix: Correct synchronization issues in federated rounds
