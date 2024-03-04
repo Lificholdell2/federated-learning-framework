@@ -237,3 +237,5 @@ class FedAvg:
 # Change on 2024-03-01 15:19:27: chore: Update TensorFlow Federated dependencies
 
 # Change on 2024-03-04 15:01:00: refactor: Optimize communication overhead between server and clients
+
+# Change on 2024-03-04 15:02:48: style: Apply consistent code formatting to client and server modules
