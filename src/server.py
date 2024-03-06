@@ -353,3 +353,5 @@ if __name__ == "__main__":
 # Change on 2024-02-28 11:48:19: chore: Clean up unused simulation scripts
 
 # Change on 2024-03-01 11:49:18: fix: Correct synchronization issues in federated rounds
+
+# Change on 2024-03-06 09:11:08: feat: Introduce differential privacy mechanisms for client data
