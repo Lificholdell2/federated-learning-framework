@@ -346,3 +346,5 @@ if __name__ == "__main__":
 # Change on 2024-02-22 09:12:22: chore: Update TensorFlow Federated dependencies
 
 # Change on 2024-03-07 17:46:07: style: Apply consistent code formatting to client and server modules
+
+# Change on 2024-03-12 12:04:28: feat: Introduce differential privacy mechanisms for client data
