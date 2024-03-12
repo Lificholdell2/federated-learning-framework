@@ -357,3 +357,5 @@ if __name__ == "__main__":
 # Change on 2024-03-06 09:11:08: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2024-03-06 13:26:04: fix: Resolve data leakage issue in client data loading
+
+# Change on 2024-03-12 16:30:51: docs: Provide detailed examples for custom model integration
