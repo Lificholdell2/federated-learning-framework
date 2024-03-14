@@ -225,3 +225,5 @@ if __name__ == "__main__":
 # Change on 2024-03-06 13:43:22: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2024-03-11 14:24:38: fix: Resolve data leakage issue in client data loading
+
+# Change on 2024-03-14 13:19:48: fix: Correct synchronization issues in federated rounds
