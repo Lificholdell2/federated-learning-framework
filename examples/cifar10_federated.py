@@ -229,3 +229,5 @@ if __name__ == "__main__":
 # Change on 2024-03-14 13:19:48: fix: Correct synchronization issues in federated rounds
 
 # Change on 2024-03-14 17:50:30: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2024-03-15 16:59:30: style: Apply consistent code formatting to client and server modules
