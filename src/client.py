@@ -348,3 +348,5 @@ if __name__ == "__main__":
 # Change on 2024-03-07 17:46:07: style: Apply consistent code formatting to client and server modules
 
 # Change on 2024-03-12 12:04:28: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2024-03-21 12:43:52: docs: Clarify federated averaging algorithm in README
