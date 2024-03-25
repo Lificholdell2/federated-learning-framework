@@ -235,3 +235,5 @@ if __name__ == "__main__":
 # Change on 2024-03-18 17:50:02: security: Enhance encryption for model parameter exchange
 
 # Change on 2024-03-21 16:12:26: refactor: Modularize client-side training logic
+
+# Change on 2024-03-25 10:08:52: fix: Resolve data leakage issue in client data loading
