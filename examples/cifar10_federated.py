@@ -243,3 +243,5 @@ if __name__ == "__main__":
 # Change on 2024-03-27 13:47:48: build: Configure CI/CD for federated learning simulations
 
 # Change on 2024-03-28 13:44:05: refactor: Optimize communication overhead between server and clients
+
+# Change on 2024-03-28 14:42:09: feat: Introduce differential privacy mechanisms for client data
