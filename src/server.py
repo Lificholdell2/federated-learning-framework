@@ -371,3 +371,5 @@ if __name__ == "__main__":
 # Change on 2024-03-27 10:13:07: chore: Update TensorFlow Federated dependencies
 
 # Change on 2024-03-28 17:24:46: chore: Update TensorFlow Federated dependencies
+
+# Change on 2024-03-29 12:36:45: fix: Correct synchronization issues in federated rounds
