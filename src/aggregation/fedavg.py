@@ -241,3 +241,5 @@ class FedAvg:
 # Change on 2024-03-04 15:02:48: style: Apply consistent code formatting to client and server modules
 
 # Change on 2024-03-21 15:05:27: feat: Implement secure aggregation for client updates
+
+# Change on 2024-04-03 11:26:22: test: Add unit tests for FedAvg aggregation logic
