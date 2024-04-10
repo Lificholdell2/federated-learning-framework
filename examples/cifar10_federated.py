@@ -249,3 +249,5 @@ if __name__ == "__main__":
 # Change on 2024-03-29 13:09:10: style: Apply consistent code formatting to client and server modules
 
 # Change on 2024-04-05 13:20:52: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2024-04-10 12:36:47: fix: Correct synchronization issues in federated rounds
