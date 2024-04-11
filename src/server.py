@@ -377,3 +377,5 @@ if __name__ == "__main__":
 # Change on 2024-04-08 17:31:11: refactor: Optimize communication overhead between server and clients
 
 # Change on 2024-04-09 13:08:52: style: Apply consistent code formatting to client and server modules
+
+# Change on 2024-04-11 10:44:35: feat: Introduce differential privacy mechanisms for client data
