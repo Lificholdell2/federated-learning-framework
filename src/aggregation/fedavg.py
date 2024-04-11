@@ -247,3 +247,5 @@ class FedAvg:
 # Change on 2024-04-08 14:03:11: security: Enhance encryption for model parameter exchange
 
 # Change on 2024-04-09 09:16:27: fix: Resolve data leakage issue in client data loading
+
+# Change on 2024-04-11 14:50:53: build: Configure CI/CD for federated learning simulations
