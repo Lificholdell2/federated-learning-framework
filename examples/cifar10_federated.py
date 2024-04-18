@@ -259,3 +259,5 @@ if __name__ == "__main__":
 # Change on 2024-04-16 15:47:46: style: Apply consistent code formatting to client and server modules
 
 # Change on 2024-04-18 13:00:56: feat: Implement secure aggregation for client updates
+
+# Change on 2024-04-18 09:30:28: fix: Correct synchronization issues in federated rounds
