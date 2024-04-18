@@ -251,3 +251,5 @@ class FedAvg:
 # Change on 2024-04-11 14:50:53: build: Configure CI/CD for federated learning simulations
 
 # Change on 2024-04-17 12:44:15: perf: Improve model training efficiency on client devices
+
+# Change on 2024-04-18 15:24:10: docs: Clarify federated averaging algorithm in README
