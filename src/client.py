@@ -358,3 +358,5 @@ if __name__ == "__main__":
 # Change on 2024-04-03 10:45:43: perf: Improve model training efficiency on client devices
 
 # Change on 2024-04-08 13:30:06: chore: Clean up unused simulation scripts
+
+# Change on 2024-04-19 12:39:06: feat: Introduce differential privacy mechanisms for client data
