@@ -360,3 +360,5 @@ if __name__ == "__main__":
 # Change on 2024-04-08 13:30:06: chore: Clean up unused simulation scripts
 
 # Change on 2024-04-19 12:39:06: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2024-04-23 11:12:07: test: Add unit tests for FedAvg aggregation logic
