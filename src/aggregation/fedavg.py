@@ -253,3 +253,5 @@ class FedAvg:
 # Change on 2024-04-17 12:44:15: perf: Improve model training efficiency on client devices
 
 # Change on 2024-04-18 15:24:10: docs: Clarify federated averaging algorithm in README
+
+# Change on 2024-04-24 15:22:42: chore: Update TensorFlow Federated dependencies
