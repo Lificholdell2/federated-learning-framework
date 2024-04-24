@@ -255,3 +255,5 @@ class FedAvg:
 # Change on 2024-04-18 15:24:10: docs: Clarify federated averaging algorithm in README
 
 # Change on 2024-04-24 15:22:42: chore: Update TensorFlow Federated dependencies
+
+# Change on 2024-04-24 10:36:49: style: Apply consistent code formatting to client and server modules
