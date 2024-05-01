@@ -381,3 +381,5 @@ if __name__ == "__main__":
 # Change on 2024-04-11 10:44:35: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2024-04-16 17:43:44: feat: Implement secure aggregation for client updates
+
+# Change on 2024-05-01 16:19:10: docs: Provide detailed examples for custom model integration
