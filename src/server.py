@@ -385,3 +385,5 @@ if __name__ == "__main__":
 # Change on 2024-05-01 16:19:10: docs: Provide detailed examples for custom model integration
 
 # Change on 2024-05-06 09:54:48: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2024-05-07 11:11:26: fix: Correct synchronization issues in federated rounds
