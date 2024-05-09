@@ -271,3 +271,5 @@ if __name__ == "__main__":
 # Change on 2024-05-08 13:46:17: refactor: Modularize client-side training logic
 
 # Change on 2024-05-09 10:36:18: docs: Clarify federated averaging algorithm in README
+
+# Change on 2024-05-09 17:47:15: style: Apply consistent code formatting to client and server modules
