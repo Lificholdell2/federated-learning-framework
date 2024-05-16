@@ -261,3 +261,5 @@ class FedAvg:
 # Change on 2024-05-03 11:26:57: chore: Update TensorFlow Federated dependencies
 
 # Change on 2024-05-14 17:34:45: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2024-05-16 10:36:50: test: Add unit tests for FedAvg aggregation logic
