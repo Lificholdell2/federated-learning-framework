@@ -281,3 +281,5 @@ if __name__ == "__main__":
 # Change on 2024-05-16 12:28:39: security: Enhance encryption for model parameter exchange
 
 # Change on 2024-05-17 14:32:02: fix: Correct synchronization issues in federated rounds
+
+# Change on 2024-05-17 10:38:27: fix: Correct synchronization issues in federated rounds
