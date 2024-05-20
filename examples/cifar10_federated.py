@@ -285,3 +285,5 @@ if __name__ == "__main__":
 # Change on 2024-05-17 10:38:27: fix: Correct synchronization issues in federated rounds
 
 # Change on 2024-05-20 17:53:18: fix: Resolve data leakage issue in client data loading
+
+# Change on 2024-05-20 11:33:47: docs: Clarify federated averaging algorithm in README
