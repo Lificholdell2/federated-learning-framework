@@ -368,3 +368,5 @@ if __name__ == "__main__":
 # Change on 2024-05-06 14:24:06: refactor: Modularize client-side training logic
 
 # Change on 2024-05-15 15:32:59: security: Enhance encryption for model parameter exchange
+
+# Change on 2024-05-21 13:47:53: chore: Clean up unused simulation scripts
