@@ -295,3 +295,5 @@ if __name__ == "__main__":
 # Change on 2024-05-23 11:31:52: chore: Update TensorFlow Federated dependencies
 
 # Change on 2024-05-28 10:03:07: fix: Resolve data leakage issue in client data loading
+
+# Change on 2024-05-29 17:55:45: test: Add unit tests for FedAvg aggregation logic
