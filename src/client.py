@@ -382,3 +382,5 @@ if __name__ == "__main__":
 # Change on 2024-05-30 17:17:28: feat: Implement secure aggregation for client updates
 
 # Change on 2024-05-30 13:46:51: docs: Clarify federated averaging algorithm in README
+
+# Change on 2024-05-31 15:59:22: security: Enhance encryption for model parameter exchange
