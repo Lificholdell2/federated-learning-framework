@@ -297,3 +297,5 @@ if __name__ == "__main__":
 # Change on 2024-05-28 10:03:07: fix: Resolve data leakage issue in client data loading
 
 # Change on 2024-05-29 17:55:45: test: Add unit tests for FedAvg aggregation logic
+
+# Change on 2024-06-03 15:29:57: test: Add unit tests for FedAvg aggregation logic
