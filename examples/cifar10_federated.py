@@ -299,3 +299,5 @@ if __name__ == "__main__":
 # Change on 2024-05-29 17:55:45: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2024-06-03 15:29:57: test: Add unit tests for FedAvg aggregation logic
+
+# Change on 2024-06-04 11:28:02: docs: Clarify federated averaging algorithm in README
