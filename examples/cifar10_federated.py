@@ -301,3 +301,5 @@ if __name__ == "__main__":
 # Change on 2024-06-03 15:29:57: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2024-06-04 11:28:02: docs: Clarify federated averaging algorithm in README
+
+# Change on 2024-06-05 14:15:29: feat: Introduce differential privacy mechanisms for client data
