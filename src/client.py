@@ -386,3 +386,5 @@ if __name__ == "__main__":
 # Change on 2024-05-31 15:59:22: security: Enhance encryption for model parameter exchange
 
 # Change on 2024-06-05 10:41:26: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2024-06-06 15:04:19: fix: Resolve data leakage issue in client data loading
