@@ -263,3 +263,5 @@ class FedAvg:
 # Change on 2024-05-14 17:34:45: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2024-05-16 10:36:50: test: Add unit tests for FedAvg aggregation logic
+
+# Change on 2024-06-06 10:09:49: fix: Resolve data leakage issue in client data loading
