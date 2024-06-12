@@ -399,3 +399,5 @@ if __name__ == "__main__":
 # Change on 2024-05-29 09:14:39: feat: Implement secure aggregation for client updates
 
 # Change on 2024-06-03 17:31:25: style: Apply consistent code formatting to client and server modules
+
+# Change on 2024-06-12 11:32:05: chore: Clean up unused simulation scripts
