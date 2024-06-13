@@ -390,3 +390,5 @@ if __name__ == "__main__":
 # Change on 2024-06-06 15:04:19: fix: Resolve data leakage issue in client data loading
 
 # Change on 2024-06-11 15:32:06: docs: Provide detailed examples for custom model integration
+
+# Change on 2024-06-13 15:22:28: refactor: Modularize client-side training logic
