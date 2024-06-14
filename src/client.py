@@ -394,3 +394,5 @@ if __name__ == "__main__":
 # Change on 2024-06-13 15:22:28: refactor: Modularize client-side training logic
 
 # Change on 2024-06-14 16:41:15: style: Apply consistent code formatting to client and server modules
+
+# Change on 2024-06-14 13:38:46: docs: Provide detailed examples for custom model integration
