@@ -271,3 +271,5 @@ class FedAvg:
 # Change on 2024-06-17 11:25:51: chore: Update TensorFlow Federated dependencies
 
 # Change on 2024-06-17 15:40:50: refactor: Modularize client-side training logic
+
+# Change on 2024-06-18 09:15:51: docs: Provide detailed examples for custom model integration
