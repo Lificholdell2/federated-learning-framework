@@ -401,3 +401,5 @@ if __name__ == "__main__":
 # Change on 2024-06-03 17:31:25: style: Apply consistent code formatting to client and server modules
 
 # Change on 2024-06-12 11:32:05: chore: Clean up unused simulation scripts
+
+# Change on 2024-06-25 11:56:26: docs: Provide detailed examples for custom model integration
