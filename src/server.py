@@ -403,3 +403,5 @@ if __name__ == "__main__":
 # Change on 2024-06-12 11:32:05: chore: Clean up unused simulation scripts
 
 # Change on 2024-06-25 11:56:26: docs: Provide detailed examples for custom model integration
+
+# Change on 2024-06-26 10:43:51: refactor: Modularize client-side training logic
