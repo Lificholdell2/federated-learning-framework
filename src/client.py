@@ -402,3 +402,5 @@ if __name__ == "__main__":
 # Change on 2024-06-25 15:17:15: refactor: Optimize communication overhead between server and clients
 
 # Change on 2024-06-25 10:59:04: docs: Clarify federated averaging algorithm in README
+
+# Change on 2024-06-26 17:18:24: docs: Provide detailed examples for custom model integration
