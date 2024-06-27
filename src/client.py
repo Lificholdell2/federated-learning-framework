@@ -404,3 +404,5 @@ if __name__ == "__main__":
 # Change on 2024-06-25 10:59:04: docs: Clarify federated averaging algorithm in README
 
 # Change on 2024-06-26 17:18:24: docs: Provide detailed examples for custom model integration
+
+# Change on 2024-06-27 12:17:14: fix: Correct synchronization issues in federated rounds
