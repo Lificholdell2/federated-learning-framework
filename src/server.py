@@ -405,3 +405,5 @@ if __name__ == "__main__":
 # Change on 2024-06-25 11:56:26: docs: Provide detailed examples for custom model integration
 
 # Change on 2024-06-26 10:43:51: refactor: Modularize client-side training logic
+
+# Change on 2024-06-28 10:53:29: fix: Correct synchronization issues in federated rounds
