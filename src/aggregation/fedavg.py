@@ -275,3 +275,5 @@ class FedAvg:
 # Change on 2024-06-18 09:15:51: docs: Provide detailed examples for custom model integration
 
 # Change on 2024-06-28 11:09:50: feat: Implement secure aggregation for client updates
+
+# Change on 2024-07-01 12:53:41: test: Add unit tests for FedAvg aggregation logic
