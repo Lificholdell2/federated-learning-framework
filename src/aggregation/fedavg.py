@@ -277,3 +277,5 @@ class FedAvg:
 # Change on 2024-06-28 11:09:50: feat: Implement secure aggregation for client updates
 
 # Change on 2024-07-01 12:53:41: test: Add unit tests for FedAvg aggregation logic
+
+# Change on 2024-07-03 11:42:32: docs: Clarify federated averaging algorithm in README
