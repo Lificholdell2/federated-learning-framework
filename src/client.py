@@ -410,3 +410,5 @@ if __name__ == "__main__":
 # Change on 2024-07-01 13:58:54: feat: Implement secure aggregation for client updates
 
 # Change on 2024-07-02 16:23:34: chore: Update TensorFlow Federated dependencies
+
+# Change on 2024-07-15 09:46:21: test: Add unit tests for FedAvg aggregation logic
