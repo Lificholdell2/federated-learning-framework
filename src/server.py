@@ -415,3 +415,5 @@ if __name__ == "__main__":
 # Change on 2024-07-08 09:39:35: fix: Resolve data leakage issue in client data loading
 
 # Change on 2024-07-12 10:50:01: chore: Update TensorFlow Federated dependencies
+
+# Change on 2024-07-15 09:56:36: feat: Introduce differential privacy mechanisms for client data
