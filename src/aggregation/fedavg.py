@@ -283,3 +283,5 @@ class FedAvg:
 # Change on 2024-07-08 12:55:06: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2024-07-08 10:26:06: chore: Clean up unused simulation scripts
+
+# Change on 2024-07-17 12:29:03: test: Add unit tests for FedAvg aggregation logic
