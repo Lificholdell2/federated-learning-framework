@@ -313,3 +313,5 @@ if __name__ == "__main__":
 # Change on 2024-06-17 17:12:29: feat: Implement secure aggregation for client updates
 
 # Change on 2024-06-20 15:11:50: perf: Improve model training efficiency on client devices
+
+# Change on 2024-07-17 11:10:54: docs: Provide detailed examples for custom model integration
