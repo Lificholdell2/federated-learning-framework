@@ -287,3 +287,5 @@ class FedAvg:
 # Change on 2024-07-17 12:29:03: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2024-07-17 17:47:06: refactor: Optimize communication overhead between server and clients
+
+# Change on 2024-07-22 15:54:50: chore: Clean up unused simulation scripts
