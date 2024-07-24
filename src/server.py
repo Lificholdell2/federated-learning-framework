@@ -419,3 +419,5 @@ if __name__ == "__main__":
 # Change on 2024-07-15 09:56:36: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2024-07-15 11:54:39: build: Configure CI/CD for federated learning simulations
+
+# Change on 2024-07-24 11:13:25: test: Add unit tests for FedAvg aggregation logic
