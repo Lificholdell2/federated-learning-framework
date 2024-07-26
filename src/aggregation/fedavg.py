@@ -293,3 +293,5 @@ class FedAvg:
 # Change on 2024-07-23 16:17:55: build: Configure CI/CD for federated learning simulations
 
 # Change on 2024-07-26 17:38:47: chore: Update TensorFlow Federated dependencies
+
+# Change on 2024-07-26 11:45:38: fix: Resolve data leakage issue in client data loading
