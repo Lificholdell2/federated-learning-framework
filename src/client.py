@@ -416,3 +416,5 @@ if __name__ == "__main__":
 # Change on 2024-07-22 16:01:50: feat: Implement secure aggregation for client updates
 
 # Change on 2024-07-22 11:21:44: refactor: Optimize communication overhead between server and clients
+
+# Change on 2024-07-26 14:19:00: refactor: Modularize client-side training logic
