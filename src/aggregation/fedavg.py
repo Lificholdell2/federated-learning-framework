@@ -295,3 +295,5 @@ class FedAvg:
 # Change on 2024-07-26 17:38:47: chore: Update TensorFlow Federated dependencies
 
 # Change on 2024-07-26 11:45:38: fix: Resolve data leakage issue in client data loading
+
+# Change on 2024-07-30 11:53:28: docs: Provide detailed examples for custom model integration
