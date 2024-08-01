@@ -299,3 +299,5 @@ class FedAvg:
 # Change on 2024-07-30 11:53:28: docs: Provide detailed examples for custom model integration
 
 # Change on 2024-07-31 09:59:44: security: Enhance encryption for model parameter exchange
+
+# Change on 2024-08-01 13:00:02: refactor: Modularize client-side training logic
