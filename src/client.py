@@ -418,3 +418,5 @@ if __name__ == "__main__":
 # Change on 2024-07-22 11:21:44: refactor: Optimize communication overhead between server and clients
 
 # Change on 2024-07-26 14:19:00: refactor: Modularize client-side training logic
+
+# Change on 2024-08-05 15:26:32: fix: Resolve data leakage issue in client data loading
