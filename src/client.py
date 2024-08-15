@@ -434,3 +434,5 @@ if __name__ == "__main__":
 # Change on 2024-08-14 16:54:04: feat: Implement secure aggregation for client updates
 
 # Change on 2024-08-15 14:00:52: test: Add unit tests for FedAvg aggregation logic
+
+# Change on 2024-08-15 10:20:55: security: Enhance encryption for model parameter exchange
