@@ -303,3 +303,5 @@ class FedAvg:
 # Change on 2024-08-01 13:00:02: refactor: Modularize client-side training logic
 
 # Change on 2024-08-01 14:09:52: docs: Provide detailed examples for custom model integration
+
+# Change on 2024-08-16 13:01:21: refactor: Optimize communication overhead between server and clients
