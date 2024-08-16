@@ -325,3 +325,5 @@ if __name__ == "__main__":
 # Change on 2024-08-07 13:19:15: chore: Update TensorFlow Federated dependencies
 
 # Change on 2024-08-14 09:50:08: perf: Improve model training efficiency on client devices
+
+# Change on 2024-08-16 16:41:58: style: Apply consistent code formatting to client and server modules
