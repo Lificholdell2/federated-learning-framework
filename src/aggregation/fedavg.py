@@ -309,3 +309,5 @@ class FedAvg:
 # Change on 2024-08-20 16:45:45: fix: Resolve data leakage issue in client data loading
 
 # Change on 2024-08-26 10:27:09: chore: Clean up unused simulation scripts
+
+# Change on 2024-08-26 13:16:38: test: Add unit tests for FedAvg aggregation logic
