@@ -431,3 +431,5 @@ if __name__ == "__main__":
 # Change on 2024-08-22 09:35:05: security: Enhance encryption for model parameter exchange
 
 # Change on 2024-08-22 13:49:35: fix: Correct synchronization issues in federated rounds
+
+# Change on 2024-08-27 16:06:24: refactor: Modularize client-side training logic
