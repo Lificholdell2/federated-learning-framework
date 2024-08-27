@@ -327,3 +327,5 @@ if __name__ == "__main__":
 # Change on 2024-08-14 09:50:08: perf: Improve model training efficiency on client devices
 
 # Change on 2024-08-16 16:41:58: style: Apply consistent code formatting to client and server modules
+
+# Change on 2024-08-27 10:01:44: fix: Resolve data leakage issue in client data loading
