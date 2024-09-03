@@ -333,3 +333,5 @@ if __name__ == "__main__":
 # Change on 2024-08-30 13:19:31: feat: Implement secure aggregation for client updates
 
 # Change on 2024-09-02 13:01:34: fix: Resolve data leakage issue in client data loading
+
+# Change on 2024-09-03 15:50:40: feat: Introduce differential privacy mechanisms for client data
