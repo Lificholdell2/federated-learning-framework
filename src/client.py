@@ -456,3 +456,5 @@ if __name__ == "__main__":
 # Change on 2024-09-04 16:46:26: fix: Resolve data leakage issue in client data loading
 
 # Change on 2024-09-04 12:17:58: build: Configure CI/CD for federated learning simulations
+
+# Change on 2024-09-04 15:41:29: chore: Clean up unused simulation scripts
