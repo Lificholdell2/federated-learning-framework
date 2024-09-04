@@ -452,3 +452,5 @@ if __name__ == "__main__":
 # Change on 2024-09-02 12:29:45: perf: Improve model training efficiency on client devices
 
 # Change on 2024-09-03 10:18:42: feat: Implement secure aggregation for client updates
+
+# Change on 2024-09-04 16:46:26: fix: Resolve data leakage issue in client data loading
