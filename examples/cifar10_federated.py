@@ -339,3 +339,5 @@ if __name__ == "__main__":
 # Change on 2024-09-03 10:56:31: feat: Implement secure aggregation for client updates
 
 # Change on 2024-09-05 17:25:46: fix: Resolve data leakage issue in client data loading
+
+# Change on 2024-09-09 16:53:22: build: Configure CI/CD for federated learning simulations
