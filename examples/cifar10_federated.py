@@ -341,3 +341,5 @@ if __name__ == "__main__":
 # Change on 2024-09-05 17:25:46: fix: Resolve data leakage issue in client data loading
 
 # Change on 2024-09-09 16:53:22: build: Configure CI/CD for federated learning simulations
+
+# Change on 2024-09-12 17:51:24: docs: Clarify federated averaging algorithm in README
