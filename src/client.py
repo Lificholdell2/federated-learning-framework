@@ -462,3 +462,5 @@ if __name__ == "__main__":
 # Change on 2024-09-10 11:53:27: security: Enhance encryption for model parameter exchange
 
 # Change on 2024-09-17 16:22:23: style: Apply consistent code formatting to client and server modules
+
+# Change on 2024-09-23 10:35:48: chore: Clean up unused simulation scripts
