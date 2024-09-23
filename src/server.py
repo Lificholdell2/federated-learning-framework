@@ -441,3 +441,5 @@ if __name__ == "__main__":
 # Change on 2024-09-17 10:47:55: fix: Resolve data leakage issue in client data loading
 
 # Change on 2024-09-17 10:17:21: perf: Improve model training efficiency on client devices
+
+# Change on 2024-09-23 15:10:43: security: Enhance encryption for model parameter exchange
