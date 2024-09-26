@@ -349,3 +349,5 @@ if __name__ == "__main__":
 # Change on 2024-09-24 09:23:26: refactor: Optimize communication overhead between server and clients
 
 # Change on 2024-09-25 12:19:48: perf: Improve model training efficiency on client devices
+
+# Change on 2024-09-26 14:47:01: docs: Clarify federated averaging algorithm in README
