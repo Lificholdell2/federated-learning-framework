@@ -319,3 +319,5 @@ class FedAvg:
 # Change on 2024-09-23 10:37:41: security: Enhance encryption for model parameter exchange
 
 # Change on 2024-09-26 09:49:33: chore: Clean up unused simulation scripts
+
+# Change on 2024-09-27 10:39:01: style: Apply consistent code formatting to client and server modules
