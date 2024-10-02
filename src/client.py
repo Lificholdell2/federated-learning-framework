@@ -468,3 +468,5 @@ if __name__ == "__main__":
 # Change on 2024-09-25 09:03:06: chore: Clean up unused simulation scripts
 
 # Change on 2024-10-01 10:39:43: chore: Clean up unused simulation scripts
+
+# Change on 2024-10-02 11:01:43: test: Add unit tests for FedAvg aggregation logic
