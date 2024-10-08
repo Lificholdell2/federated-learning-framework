@@ -325,3 +325,5 @@ class FedAvg:
 # Change on 2024-10-03 10:33:51: security: Enhance encryption for model parameter exchange
 
 # Change on 2024-10-08 10:51:29: fix: Resolve data leakage issue in client data loading
+
+# Change on 2024-10-08 11:01:42: test: Add unit tests for FedAvg aggregation logic
