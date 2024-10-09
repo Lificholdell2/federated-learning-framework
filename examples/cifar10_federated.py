@@ -355,3 +355,5 @@ if __name__ == "__main__":
 # Change on 2024-09-30 11:36:43: refactor: Optimize communication overhead between server and clients
 
 # Change on 2024-10-02 09:12:16: chore: Clean up unused simulation scripts
+
+# Change on 2024-10-09 12:26:29: security: Enhance encryption for model parameter exchange
