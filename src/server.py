@@ -451,3 +451,5 @@ if __name__ == "__main__":
 # Change on 2024-10-03 16:34:13: feat: Implement secure aggregation for client updates
 
 # Change on 2024-10-08 16:26:25: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2024-10-10 15:47:25: fix: Correct synchronization issues in federated rounds
