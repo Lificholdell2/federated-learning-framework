@@ -357,3 +357,5 @@ if __name__ == "__main__":
 # Change on 2024-10-02 09:12:16: chore: Clean up unused simulation scripts
 
 # Change on 2024-10-09 12:26:29: security: Enhance encryption for model parameter exchange
+
+# Change on 2024-10-11 17:01:20: docs: Clarify federated averaging algorithm in README
