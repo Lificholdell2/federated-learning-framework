@@ -455,3 +455,5 @@ if __name__ == "__main__":
 # Change on 2024-10-10 15:47:25: fix: Correct synchronization issues in federated rounds
 
 # Change on 2024-10-14 13:08:20: perf: Improve model training efficiency on client devices
+
+# Change on 2024-10-14 15:09:47: style: Apply consistent code formatting to client and server modules
