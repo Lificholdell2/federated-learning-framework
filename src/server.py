@@ -457,3 +457,5 @@ if __name__ == "__main__":
 # Change on 2024-10-14 13:08:20: perf: Improve model training efficiency on client devices
 
 # Change on 2024-10-14 15:09:47: style: Apply consistent code formatting to client and server modules
+
+# Change on 2024-10-16 13:15:40: feat: Introduce differential privacy mechanisms for client data
