@@ -478,3 +478,5 @@ if __name__ == "__main__":
 # Change on 2024-10-11 11:40:17: docs: Clarify federated averaging algorithm in README
 
 # Change on 2024-10-17 16:52:44: refactor: Modularize client-side training logic
+
+# Change on 2024-10-18 09:43:34: docs: Provide detailed examples for custom model integration
