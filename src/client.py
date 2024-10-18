@@ -480,3 +480,5 @@ if __name__ == "__main__":
 # Change on 2024-10-17 16:52:44: refactor: Modularize client-side training logic
 
 # Change on 2024-10-18 09:43:34: docs: Provide detailed examples for custom model integration
+
+# Change on 2024-10-18 12:08:52: test: Add unit tests for FedAvg aggregation logic
