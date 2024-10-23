@@ -484,3 +484,5 @@ if __name__ == "__main__":
 # Change on 2024-10-18 12:08:52: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2024-10-21 15:41:26: fix: Resolve data leakage issue in client data loading
+
+# Change on 2024-10-23 17:15:19: chore: Clean up unused simulation scripts
