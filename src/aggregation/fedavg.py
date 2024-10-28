@@ -333,3 +333,5 @@ class FedAvg:
 # Change on 2024-10-23 13:48:50: build: Configure CI/CD for federated learning simulations
 
 # Change on 2024-10-25 15:10:18: docs: Clarify federated averaging algorithm in README
+
+# Change on 2024-10-28 15:39:19: feat: Introduce differential privacy mechanisms for client data
