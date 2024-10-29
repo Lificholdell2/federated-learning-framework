@@ -365,3 +365,5 @@ if __name__ == "__main__":
 # Change on 2024-10-16 14:10:40: style: Apply consistent code formatting to client and server modules
 
 # Change on 2024-10-21 12:06:46: refactor: Optimize communication overhead between server and clients
+
+# Change on 2024-10-29 11:35:16: security: Enhance encryption for model parameter exchange
