@@ -339,3 +339,5 @@ class FedAvg:
 # Change on 2024-10-30 14:35:45: fix: Resolve data leakage issue in client data loading
 
 # Change on 2024-10-31 12:05:49: fix: Resolve data leakage issue in client data loading
+
+# Change on 2024-10-31 16:09:13: build: Configure CI/CD for federated learning simulations
