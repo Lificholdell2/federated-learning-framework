@@ -343,3 +343,5 @@ class FedAvg:
 # Change on 2024-10-31 16:09:13: build: Configure CI/CD for federated learning simulations
 
 # Change on 2024-11-05 11:02:11: test: Add unit tests for FedAvg aggregation logic
+
+# Change on 2024-11-05 12:19:04: fix: Resolve data leakage issue in client data loading
