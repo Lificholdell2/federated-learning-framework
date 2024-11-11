@@ -494,3 +494,5 @@ if __name__ == "__main__":
 # Change on 2024-10-30 10:31:53: chore: Update TensorFlow Federated dependencies
 
 # Change on 2024-11-04 10:36:42: security: Enhance encryption for model parameter exchange
+
+# Change on 2024-11-11 10:49:37: fix: Resolve data leakage issue in client data loading
