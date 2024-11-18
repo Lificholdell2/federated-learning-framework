@@ -345,3 +345,5 @@ class FedAvg:
 # Change on 2024-11-05 11:02:11: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2024-11-05 12:19:04: fix: Resolve data leakage issue in client data loading
+
+# Change on 2024-11-18 09:27:15: docs: Clarify federated averaging algorithm in README
