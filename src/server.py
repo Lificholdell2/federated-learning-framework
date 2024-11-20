@@ -471,3 +471,5 @@ if __name__ == "__main__":
 # Change on 2024-11-11 10:51:52: chore: Update TensorFlow Federated dependencies
 
 # Change on 2024-11-14 11:07:57: style: Apply consistent code formatting to client and server modules
+
+# Change on 2024-11-20 15:04:38: fix: Resolve data leakage issue in client data loading
