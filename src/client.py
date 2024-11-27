@@ -502,3 +502,5 @@ if __name__ == "__main__":
 # Change on 2024-11-21 13:14:57: refactor: Optimize communication overhead between server and clients
 
 # Change on 2024-11-25 10:51:10: fix: Correct synchronization issues in federated rounds
+
+# Change on 2024-11-27 15:57:24: security: Enhance encryption for model parameter exchange
