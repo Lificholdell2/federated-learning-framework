@@ -504,3 +504,5 @@ if __name__ == "__main__":
 # Change on 2024-11-25 10:51:10: fix: Correct synchronization issues in federated rounds
 
 # Change on 2024-11-27 15:57:24: security: Enhance encryption for model parameter exchange
+
+# Change on 2024-11-28 12:32:19: docs: Clarify federated averaging algorithm in README
