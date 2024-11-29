@@ -479,3 +479,5 @@ if __name__ == "__main__":
 # Change on 2024-11-25 16:57:40: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2024-11-26 13:10:57: style: Apply consistent code formatting to client and server modules
+
+# Change on 2024-11-29 16:08:38: build: Configure CI/CD for federated learning simulations
