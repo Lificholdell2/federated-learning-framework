@@ -487,3 +487,5 @@ if __name__ == "__main__":
 # Change on 2024-12-05 13:19:10: fix: Correct synchronization issues in federated rounds
 
 # Change on 2024-12-06 10:01:30: chore: Clean up unused simulation scripts
+
+# Change on 2024-12-06 17:17:27: refactor: Modularize client-side training logic
