@@ -357,3 +357,5 @@ class FedAvg:
 # Change on 2024-12-03 11:23:01: refactor: Optimize communication overhead between server and clients
 
 # Change on 2024-12-06 16:33:01: feat: Implement secure aggregation for client updates
+
+# Change on 2024-12-09 16:20:35: security: Enhance encryption for model parameter exchange
