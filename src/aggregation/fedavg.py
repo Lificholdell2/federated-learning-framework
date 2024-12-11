@@ -359,3 +359,5 @@ class FedAvg:
 # Change on 2024-12-06 16:33:01: feat: Implement secure aggregation for client updates
 
 # Change on 2024-12-09 16:20:35: security: Enhance encryption for model parameter exchange
+
+# Change on 2024-12-11 10:26:38: docs: Clarify federated averaging algorithm in README
