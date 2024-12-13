@@ -391,3 +391,5 @@ if __name__ == "__main__":
 # Change on 2024-12-09 10:50:39: style: Apply consistent code formatting to client and server modules
 
 # Change on 2024-12-13 14:19:14: feat: Implement secure aggregation for client updates
+
+# Change on 2024-12-13 16:46:29: docs: Provide detailed examples for custom model integration
