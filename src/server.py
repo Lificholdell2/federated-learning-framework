@@ -491,3 +491,5 @@ if __name__ == "__main__":
 # Change on 2024-12-06 17:17:27: refactor: Modularize client-side training logic
 
 # Change on 2024-12-13 14:17:48: refactor: Modularize client-side training logic
+
+# Change on 2024-12-16 17:51:26: refactor: Optimize communication overhead between server and clients
