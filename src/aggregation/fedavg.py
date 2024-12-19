@@ -363,3 +363,5 @@ class FedAvg:
 # Change on 2024-12-11 10:26:38: docs: Clarify federated averaging algorithm in README
 
 # Change on 2024-12-18 12:12:05: refactor: Optimize communication overhead between server and clients
+
+# Change on 2024-12-19 11:41:09: docs: Clarify federated averaging algorithm in README
