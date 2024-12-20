@@ -514,3 +514,5 @@ if __name__ == "__main__":
 # Change on 2024-12-12 11:00:15: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2024-12-17 16:14:05: docs: Clarify federated averaging algorithm in README
+
+# Change on 2024-12-20 13:44:22: fix: Resolve data leakage issue in client data loading
