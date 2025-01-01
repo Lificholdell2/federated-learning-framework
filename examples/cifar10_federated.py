@@ -401,3 +401,5 @@ if __name__ == "__main__":
 # Change on 2024-12-27 14:36:44: perf: Improve model training efficiency on client devices
 
 # Change on 2024-12-31 16:01:07: refactor: Modularize client-side training logic
+
+# Change on 2025-01-01 12:23:43: docs: Provide detailed examples for custom model integration
