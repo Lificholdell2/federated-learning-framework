@@ -367,3 +367,5 @@ class FedAvg:
 # Change on 2024-12-19 11:41:09: docs: Clarify federated averaging algorithm in README
 
 # Change on 2024-12-26 13:44:01: refactor: Modularize client-side training logic
+
+# Change on 2025-01-02 15:31:57: docs: Provide detailed examples for custom model integration
