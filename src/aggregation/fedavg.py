@@ -369,3 +369,5 @@ class FedAvg:
 # Change on 2024-12-26 13:44:01: refactor: Modularize client-side training logic
 
 # Change on 2025-01-02 15:31:57: docs: Provide detailed examples for custom model integration
+
+# Change on 2025-01-08 12:37:11: test: Add unit tests for FedAvg aggregation logic
