@@ -503,3 +503,5 @@ if __name__ == "__main__":
 # Change on 2024-12-23 16:31:24: refactor: Modularize client-side training logic
 
 # Change on 2024-12-30 14:39:50: security: Enhance encryption for model parameter exchange
+
+# Change on 2025-01-09 12:01:41: refactor: Optimize communication overhead between server and clients
