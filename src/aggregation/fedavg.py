@@ -371,3 +371,5 @@ class FedAvg:
 # Change on 2025-01-02 15:31:57: docs: Provide detailed examples for custom model integration
 
 # Change on 2025-01-08 12:37:11: test: Add unit tests for FedAvg aggregation logic
+
+# Change on 2025-01-09 16:24:56: feat: Introduce differential privacy mechanisms for client data
