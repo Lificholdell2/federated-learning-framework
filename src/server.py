@@ -507,3 +507,5 @@ if __name__ == "__main__":
 # Change on 2025-01-09 12:01:41: refactor: Optimize communication overhead between server and clients
 
 # Change on 2025-01-09 17:19:04: refactor: Modularize client-side training logic
+
+# Change on 2025-01-15 09:15:10: style: Apply consistent code formatting to client and server modules
