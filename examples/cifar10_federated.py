@@ -405,3 +405,5 @@ if __name__ == "__main__":
 # Change on 2025-01-01 12:23:43: docs: Provide detailed examples for custom model integration
 
 # Change on 2025-01-13 14:43:41: fix: Resolve data leakage issue in client data loading
+
+# Change on 2025-01-16 10:02:23: chore: Clean up unused simulation scripts
