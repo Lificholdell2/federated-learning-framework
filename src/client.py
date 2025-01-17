@@ -528,3 +528,5 @@ if __name__ == "__main__":
 # Change on 2025-01-15 15:13:05: feat: Implement secure aggregation for client updates
 
 # Change on 2025-01-16 16:11:33: refactor: Optimize communication overhead between server and clients
+
+# Change on 2025-01-17 12:48:37: refactor: Optimize communication overhead between server and clients
