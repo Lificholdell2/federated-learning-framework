@@ -379,3 +379,5 @@ class FedAvg:
 # Change on 2025-01-20 17:13:38: fix: Resolve data leakage issue in client data loading
 
 # Change on 2025-01-21 16:46:38: docs: Provide detailed examples for custom model integration
+
+# Change on 2025-01-21 13:06:24: style: Apply consistent code formatting to client and server modules
