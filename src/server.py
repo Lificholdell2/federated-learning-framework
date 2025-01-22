@@ -511,3 +511,5 @@ if __name__ == "__main__":
 # Change on 2025-01-15 09:15:10: style: Apply consistent code formatting to client and server modules
 
 # Change on 2025-01-20 11:06:34: build: Configure CI/CD for federated learning simulations
+
+# Change on 2025-01-22 09:31:42: refactor: Modularize client-side training logic
