@@ -532,3 +532,5 @@ if __name__ == "__main__":
 # Change on 2025-01-17 12:48:37: refactor: Optimize communication overhead between server and clients
 
 # Change on 2025-01-22 16:54:32: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2025-01-23 10:49:05: chore: Clean up unused simulation scripts
