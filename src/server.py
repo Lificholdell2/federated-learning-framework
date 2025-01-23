@@ -513,3 +513,5 @@ if __name__ == "__main__":
 # Change on 2025-01-20 11:06:34: build: Configure CI/CD for federated learning simulations
 
 # Change on 2025-01-22 09:31:42: refactor: Modularize client-side training logic
+
+# Change on 2025-01-23 14:05:35: docs: Clarify federated averaging algorithm in README
