@@ -381,3 +381,5 @@ class FedAvg:
 # Change on 2025-01-21 16:46:38: docs: Provide detailed examples for custom model integration
 
 # Change on 2025-01-21 13:06:24: style: Apply consistent code formatting to client and server modules
+
+# Change on 2025-01-24 10:31:09: docs: Clarify federated averaging algorithm in README
