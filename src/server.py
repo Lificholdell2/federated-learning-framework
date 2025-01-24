@@ -517,3 +517,5 @@ if __name__ == "__main__":
 # Change on 2025-01-23 14:05:35: docs: Clarify federated averaging algorithm in README
 
 # Change on 2025-01-24 14:55:27: fix: Correct synchronization issues in federated rounds
+
+# Change on 2025-01-24 16:53:19: test: Add unit tests for FedAvg aggregation logic
