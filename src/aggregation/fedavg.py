@@ -387,3 +387,5 @@ class FedAvg:
 # Change on 2025-01-29 17:49:18: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2025-02-03 17:06:11: fix: Resolve data leakage issue in client data loading
+
+# Change on 2025-02-03 13:22:41: perf: Improve model training efficiency on client devices
