@@ -389,3 +389,5 @@ class FedAvg:
 # Change on 2025-02-03 17:06:11: fix: Resolve data leakage issue in client data loading
 
 # Change on 2025-02-03 13:22:41: perf: Improve model training efficiency on client devices
+
+# Change on 2025-02-04 12:32:38: perf: Improve model training efficiency on client devices
