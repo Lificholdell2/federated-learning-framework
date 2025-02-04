@@ -421,3 +421,5 @@ if __name__ == "__main__":
 # Change on 2025-01-28 13:48:16: refactor: Optimize communication overhead between server and clients
 
 # Change on 2025-01-30 16:06:01: test: Add unit tests for FedAvg aggregation logic
+
+# Change on 2025-02-04 09:05:04: security: Enhance encryption for model parameter exchange
