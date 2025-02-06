@@ -523,3 +523,5 @@ if __name__ == "__main__":
 # Change on 2025-01-31 09:53:01: build: Configure CI/CD for federated learning simulations
 
 # Change on 2025-02-03 11:14:18: test: Add unit tests for FedAvg aggregation logic
+
+# Change on 2025-02-06 16:02:14: test: Add unit tests for FedAvg aggregation logic
