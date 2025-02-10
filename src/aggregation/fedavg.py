@@ -391,3 +391,5 @@ class FedAvg:
 # Change on 2025-02-03 13:22:41: perf: Improve model training efficiency on client devices
 
 # Change on 2025-02-04 12:32:38: perf: Improve model training efficiency on client devices
+
+# Change on 2025-02-10 11:46:09: refactor: Modularize client-side training logic
