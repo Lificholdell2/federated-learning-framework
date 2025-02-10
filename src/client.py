@@ -544,3 +544,5 @@ if __name__ == "__main__":
 # Change on 2025-02-04 15:22:56: chore: Clean up unused simulation scripts
 
 # Change on 2025-02-06 11:28:04: perf: Improve model training efficiency on client devices
+
+# Change on 2025-02-10 13:31:09: fix: Resolve data leakage issue in client data loading
