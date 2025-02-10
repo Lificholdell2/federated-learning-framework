@@ -393,3 +393,5 @@ class FedAvg:
 # Change on 2025-02-04 12:32:38: perf: Improve model training efficiency on client devices
 
 # Change on 2025-02-10 11:46:09: refactor: Modularize client-side training logic
+
+# Change on 2025-02-10 15:27:54: test: Add unit tests for FedAvg aggregation logic
