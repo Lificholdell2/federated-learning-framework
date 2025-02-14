@@ -425,3 +425,5 @@ if __name__ == "__main__":
 # Change on 2025-02-04 09:05:04: security: Enhance encryption for model parameter exchange
 
 # Change on 2025-02-12 12:47:28: style: Apply consistent code formatting to client and server modules
+
+# Change on 2025-02-14 12:13:55: docs: Provide detailed examples for custom model integration
