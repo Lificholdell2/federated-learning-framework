@@ -550,3 +550,5 @@ if __name__ == "__main__":
 # Change on 2025-02-18 14:07:54: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2025-02-18 11:27:08: build: Configure CI/CD for federated learning simulations
+
+# Change on 2025-02-25 09:12:38: refactor: Optimize communication overhead between server and clients
