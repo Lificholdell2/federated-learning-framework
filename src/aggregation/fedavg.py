@@ -399,3 +399,5 @@ class FedAvg:
 # Change on 2025-02-12 14:07:47: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2025-02-13 10:59:57: refactor: Optimize communication overhead between server and clients
+
+# Change on 2025-02-27 12:32:34: refactor: Optimize communication overhead between server and clients
