@@ -433,3 +433,5 @@ if __name__ == "__main__":
 # Change on 2025-02-27 17:33:46: chore: Clean up unused simulation scripts
 
 # Change on 2025-03-05 09:42:47: fix: Correct synchronization issues in federated rounds
+
+# Change on 2025-03-06 09:54:53: docs: Clarify federated averaging algorithm in README
