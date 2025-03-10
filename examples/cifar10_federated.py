@@ -435,3 +435,5 @@ if __name__ == "__main__":
 # Change on 2025-03-05 09:42:47: fix: Correct synchronization issues in federated rounds
 
 # Change on 2025-03-06 09:54:53: docs: Clarify federated averaging algorithm in README
+
+# Change on 2025-03-10 13:47:00: feat: Introduce differential privacy mechanisms for client data
