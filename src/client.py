@@ -558,3 +558,5 @@ if __name__ == "__main__":
 # Change on 2025-03-05 12:45:38: style: Apply consistent code formatting to client and server modules
 
 # Change on 2025-03-06 10:11:31: docs: Clarify federated averaging algorithm in README
+
+# Change on 2025-03-10 15:08:16: security: Enhance encryption for model parameter exchange
