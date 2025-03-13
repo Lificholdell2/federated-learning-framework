@@ -562,3 +562,5 @@ if __name__ == "__main__":
 # Change on 2025-03-10 15:08:16: security: Enhance encryption for model parameter exchange
 
 # Change on 2025-03-11 16:19:37: perf: Improve model training efficiency on client devices
+
+# Change on 2025-03-13 12:28:27: chore: Clean up unused simulation scripts
