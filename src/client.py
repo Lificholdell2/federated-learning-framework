@@ -564,3 +564,5 @@ if __name__ == "__main__":
 # Change on 2025-03-11 16:19:37: perf: Improve model training efficiency on client devices
 
 # Change on 2025-03-13 12:28:27: chore: Clean up unused simulation scripts
+
+# Change on 2025-03-14 13:25:57: docs: Provide detailed examples for custom model integration
