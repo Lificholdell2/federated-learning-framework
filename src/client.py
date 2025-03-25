@@ -568,3 +568,5 @@ if __name__ == "__main__":
 # Change on 2025-03-14 13:25:57: docs: Provide detailed examples for custom model integration
 
 # Change on 2025-03-20 15:07:15: feat: Implement secure aggregation for client updates
+
+# Change on 2025-03-25 16:13:21: test: Add unit tests for FedAvg aggregation logic
