@@ -405,3 +405,5 @@ class FedAvg:
 # Change on 2025-03-03 14:37:12: style: Apply consistent code formatting to client and server modules
 
 # Change on 2025-03-13 11:50:29: feat: Implement secure aggregation for client updates
+
+# Change on 2025-03-26 14:26:10: build: Configure CI/CD for federated learning simulations
