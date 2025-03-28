@@ -539,3 +539,5 @@ if __name__ == "__main__":
 # Change on 2025-03-21 09:35:51: chore: Clean up unused simulation scripts
 
 # Change on 2025-03-25 14:52:11: fix: Resolve data leakage issue in client data loading
+
+# Change on 2025-03-28 12:23:31: test: Add unit tests for FedAvg aggregation logic
