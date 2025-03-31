@@ -407,3 +407,5 @@ class FedAvg:
 # Change on 2025-03-13 11:50:29: feat: Implement secure aggregation for client updates
 
 # Change on 2025-03-26 14:26:10: build: Configure CI/CD for federated learning simulations
+
+# Change on 2025-03-31 16:03:02: feat: Introduce differential privacy mechanisms for client data
