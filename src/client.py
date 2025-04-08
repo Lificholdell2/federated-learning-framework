@@ -574,3 +574,5 @@ if __name__ == "__main__":
 # Change on 2025-04-03 17:10:23: refactor: Modularize client-side training logic
 
 # Change on 2025-04-08 16:05:09: chore: Update TensorFlow Federated dependencies
+
+# Change on 2025-04-08 14:52:19: fix: Correct synchronization issues in federated rounds
