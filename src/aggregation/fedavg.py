@@ -415,3 +415,5 @@ class FedAvg:
 # Change on 2025-04-03 11:59:40: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2025-04-08 09:03:18: docs: Clarify federated averaging algorithm in README
+
+# Change on 2025-04-10 12:17:15: feat: Introduce differential privacy mechanisms for client data
