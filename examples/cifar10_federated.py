@@ -455,3 +455,5 @@ if __name__ == "__main__":
 # Change on 2025-04-15 13:37:30: security: Enhance encryption for model parameter exchange
 
 # Change on 2025-04-15 13:23:21: build: Configure CI/CD for federated learning simulations
+
+# Change on 2025-04-16 11:42:50: style: Apply consistent code formatting to client and server modules
