@@ -419,3 +419,5 @@ class FedAvg:
 # Change on 2025-04-10 12:17:15: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2025-04-17 09:00:13: refactor: Modularize client-side training logic
+
+# Change on 2025-04-17 15:11:56: security: Enhance encryption for model parameter exchange
