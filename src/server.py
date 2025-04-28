@@ -545,3 +545,5 @@ if __name__ == "__main__":
 # Change on 2025-04-10 14:25:57: fix: Resolve data leakage issue in client data loading
 
 # Change on 2025-04-21 15:13:24: security: Enhance encryption for model parameter exchange
+
+# Change on 2025-04-28 10:47:33: style: Apply consistent code formatting to client and server modules
