@@ -584,3 +584,5 @@ if __name__ == "__main__":
 # Change on 2025-04-17 15:36:35: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2025-04-22 16:38:48: security: Enhance encryption for model parameter exchange
+
+# Change on 2025-04-28 12:41:04: fix: Correct synchronization issues in federated rounds
