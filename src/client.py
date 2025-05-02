@@ -588,3 +588,5 @@ if __name__ == "__main__":
 # Change on 2025-04-28 12:41:04: fix: Correct synchronization issues in federated rounds
 
 # Change on 2025-05-02 10:23:03: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2025-05-02 12:07:16: style: Apply consistent code formatting to client and server modules
