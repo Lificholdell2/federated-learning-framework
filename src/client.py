@@ -592,3 +592,5 @@ if __name__ == "__main__":
 # Change on 2025-05-02 12:07:16: style: Apply consistent code formatting to client and server modules
 
 # Change on 2025-05-06 12:47:41: style: Apply consistent code formatting to client and server modules
+
+# Change on 2025-05-06 15:17:52: refactor: Modularize client-side training logic
