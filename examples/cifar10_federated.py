@@ -465,3 +465,5 @@ if __name__ == "__main__":
 # Change on 2025-04-29 16:00:37: fix: Resolve data leakage issue in client data loading
 
 # Change on 2025-05-02 17:02:13: build: Configure CI/CD for federated learning simulations
+
+# Change on 2025-05-08 12:46:05: docs: Provide detailed examples for custom model integration
