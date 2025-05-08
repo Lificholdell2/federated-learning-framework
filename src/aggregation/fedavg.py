@@ -427,3 +427,5 @@ class FedAvg:
 # Change on 2025-04-21 16:52:09: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2025-05-06 13:50:14: refactor: Modularize client-side training logic
+
+# Change on 2025-05-08 16:46:33: build: Configure CI/CD for federated learning simulations
