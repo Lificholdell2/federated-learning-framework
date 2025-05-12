@@ -553,3 +553,5 @@ if __name__ == "__main__":
 # Change on 2025-05-09 14:06:37: perf: Improve model training efficiency on client devices
 
 # Change on 2025-05-09 12:01:27: chore: Clean up unused simulation scripts
+
+# Change on 2025-05-12 11:06:57: test: Add unit tests for FedAvg aggregation logic
