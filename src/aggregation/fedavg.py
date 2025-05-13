@@ -429,3 +429,5 @@ class FedAvg:
 # Change on 2025-05-06 13:50:14: refactor: Modularize client-side training logic
 
 # Change on 2025-05-08 16:46:33: build: Configure CI/CD for federated learning simulations
+
+# Change on 2025-05-13 14:44:35: perf: Improve model training efficiency on client devices
