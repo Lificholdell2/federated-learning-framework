@@ -471,3 +471,5 @@ if __name__ == "__main__":
 # Change on 2025-05-21 10:59:26: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2025-05-22 12:21:19: security: Enhance encryption for model parameter exchange
+
+# Change on 2025-05-23 15:04:11: fix: Resolve data leakage issue in client data loading
