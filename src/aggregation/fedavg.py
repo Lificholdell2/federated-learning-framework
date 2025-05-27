@@ -435,3 +435,5 @@ class FedAvg:
 # Change on 2025-05-15 09:15:14: perf: Improve model training efficiency on client devices
 
 # Change on 2025-05-19 17:23:35: build: Configure CI/CD for federated learning simulations
+
+# Change on 2025-05-27 09:05:14: docs: Provide detailed examples for custom model integration
