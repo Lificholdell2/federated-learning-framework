@@ -604,3 +604,5 @@ if __name__ == "__main__":
 # Change on 2025-05-22 13:11:04: chore: Clean up unused simulation scripts
 
 # Change on 2025-05-28 15:41:59: feat: Implement secure aggregation for client updates
+
+# Change on 2025-05-28 15:47:54: build: Configure CI/CD for federated learning simulations
