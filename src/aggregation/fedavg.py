@@ -437,3 +437,5 @@ class FedAvg:
 # Change on 2025-05-19 17:23:35: build: Configure CI/CD for federated learning simulations
 
 # Change on 2025-05-27 09:05:14: docs: Provide detailed examples for custom model integration
+
+# Change on 2025-05-29 14:02:26: chore: Update TensorFlow Federated dependencies
