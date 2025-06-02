@@ -441,3 +441,5 @@ class FedAvg:
 # Change on 2025-05-29 14:02:26: chore: Update TensorFlow Federated dependencies
 
 # Change on 2025-05-30 12:29:07: chore: Update TensorFlow Federated dependencies
+
+# Change on 2025-06-02 10:46:54: test: Add unit tests for FedAvg aggregation logic
