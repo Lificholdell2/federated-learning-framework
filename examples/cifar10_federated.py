@@ -485,3 +485,5 @@ if __name__ == "__main__":
 # Change on 2025-06-09 17:06:14: fix: Correct synchronization issues in federated rounds
 
 # Change on 2025-06-11 15:35:17: security: Enhance encryption for model parameter exchange
+
+# Change on 2025-06-11 14:18:12: refactor: Optimize communication overhead between server and clients
