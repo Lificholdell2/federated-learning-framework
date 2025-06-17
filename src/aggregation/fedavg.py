@@ -447,3 +447,5 @@ class FedAvg:
 # Change on 2025-06-11 10:26:25: refactor: Modularize client-side training logic
 
 # Change on 2025-06-12 12:06:28: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2025-06-17 16:15:21: build: Configure CI/CD for federated learning simulations
