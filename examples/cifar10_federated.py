@@ -493,3 +493,5 @@ if __name__ == "__main__":
 # Change on 2025-06-16 09:30:51: docs: Clarify federated averaging algorithm in README
 
 # Change on 2025-06-17 12:02:00: fix: Resolve data leakage issue in client data loading
+
+# Change on 2025-06-18 15:13:49: docs: Provide detailed examples for custom model integration
