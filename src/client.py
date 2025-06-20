@@ -608,3 +608,5 @@ if __name__ == "__main__":
 # Change on 2025-05-28 15:47:54: build: Configure CI/CD for federated learning simulations
 
 # Change on 2025-06-12 12:49:49: refactor: Modularize client-side training logic
+
+# Change on 2025-06-20 09:20:27: test: Add unit tests for FedAvg aggregation logic
