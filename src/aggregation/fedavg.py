@@ -451,3 +451,5 @@ class FedAvg:
 # Change on 2025-06-17 16:15:21: build: Configure CI/CD for federated learning simulations
 
 # Change on 2025-06-23 17:58:41: chore: Clean up unused simulation scripts
+
+# Change on 2025-06-23 16:26:16: chore: Clean up unused simulation scripts
