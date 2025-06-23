@@ -449,3 +449,5 @@ class FedAvg:
 # Change on 2025-06-12 12:06:28: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2025-06-17 16:15:21: build: Configure CI/CD for federated learning simulations
+
+# Change on 2025-06-23 17:58:41: chore: Clean up unused simulation scripts
