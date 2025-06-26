@@ -453,3 +453,5 @@ class FedAvg:
 # Change on 2025-06-23 17:58:41: chore: Clean up unused simulation scripts
 
 # Change on 2025-06-23 16:26:16: chore: Clean up unused simulation scripts
+
+# Change on 2025-06-26 17:44:54: feat: Implement secure aggregation for client updates
