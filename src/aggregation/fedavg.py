@@ -457,3 +457,5 @@ class FedAvg:
 # Change on 2025-06-26 17:44:54: feat: Implement secure aggregation for client updates
 
 # Change on 2025-06-26 13:50:22: feat: Implement secure aggregation for client updates
+
+# Change on 2025-06-27 11:26:14: perf: Improve model training efficiency on client devices
