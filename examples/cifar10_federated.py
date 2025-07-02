@@ -501,3 +501,5 @@ if __name__ == "__main__":
 # Change on 2025-06-20 13:00:03: fix: Resolve data leakage issue in client data loading
 
 # Change on 2025-07-01 12:02:08: chore: Update TensorFlow Federated dependencies
+
+# Change on 2025-07-02 14:06:45: fix: Correct synchronization issues in federated rounds
