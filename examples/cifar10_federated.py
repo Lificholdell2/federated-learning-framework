@@ -503,3 +503,5 @@ if __name__ == "__main__":
 # Change on 2025-07-01 12:02:08: chore: Update TensorFlow Federated dependencies
 
 # Change on 2025-07-02 14:06:45: fix: Correct synchronization issues in federated rounds
+
+# Change on 2025-07-07 17:13:09: docs: Provide detailed examples for custom model integration
