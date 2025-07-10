@@ -461,3 +461,5 @@ class FedAvg:
 # Change on 2025-06-27 11:26:14: perf: Improve model training efficiency on client devices
 
 # Change on 2025-06-30 11:30:43: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2025-07-10 16:19:56: feat: Implement secure aggregation for client updates
