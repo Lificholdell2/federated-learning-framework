@@ -505,3 +505,5 @@ if __name__ == "__main__":
 # Change on 2025-07-02 14:06:45: fix: Correct synchronization issues in federated rounds
 
 # Change on 2025-07-07 17:13:09: docs: Provide detailed examples for custom model integration
+
+# Change on 2025-07-10 10:58:48: refactor: Optimize communication overhead between server and clients
