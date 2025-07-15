@@ -509,3 +509,5 @@ if __name__ == "__main__":
 # Change on 2025-07-10 10:58:48: refactor: Optimize communication overhead between server and clients
 
 # Change on 2025-07-14 16:15:22: docs: Provide detailed examples for custom model integration
+
+# Change on 2025-07-15 17:38:43: chore: Clean up unused simulation scripts
