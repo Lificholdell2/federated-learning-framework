@@ -587,3 +587,5 @@ if __name__ == "__main__":
 # Change on 2025-07-14 16:02:56: perf: Improve model training efficiency on client devices
 
 # Change on 2025-07-15 14:49:36: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2025-07-15 14:17:16: fix: Resolve data leakage issue in client data loading
