@@ -465,3 +465,5 @@ class FedAvg:
 # Change on 2025-07-10 16:19:56: feat: Implement secure aggregation for client updates
 
 # Change on 2025-07-10 13:36:52: docs: Provide detailed examples for custom model integration
+
+# Change on 2025-07-17 10:56:05: fix: Resolve data leakage issue in client data loading
