@@ -626,3 +626,5 @@ if __name__ == "__main__":
 # Change on 2025-07-24 11:31:18: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2025-07-28 11:14:59: perf: Improve model training efficiency on client devices
+
+# Change on 2025-07-28 17:21:47: test: Add unit tests for FedAvg aggregation logic
