@@ -601,3 +601,5 @@ if __name__ == "__main__":
 # Change on 2025-08-06 12:15:18: chore: Clean up unused simulation scripts
 
 # Change on 2025-08-08 17:07:22: refactor: Optimize communication overhead between server and clients
+
+# Change on 2025-08-08 09:59:15: style: Apply consistent code formatting to client and server modules
