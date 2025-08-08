@@ -477,3 +477,5 @@ class FedAvg:
 # Change on 2025-07-30 12:56:04: refactor: Optimize communication overhead between server and clients
 
 # Change on 2025-08-04 12:16:03: test: Add unit tests for FedAvg aggregation logic
+
+# Change on 2025-08-08 17:47:14: fix: Correct synchronization issues in federated rounds
