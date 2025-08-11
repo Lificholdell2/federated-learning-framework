@@ -527,3 +527,5 @@ if __name__ == "__main__":
 # Change on 2025-07-30 15:18:24: perf: Improve model training efficiency on client devices
 
 # Change on 2025-08-04 17:14:06: docs: Provide detailed examples for custom model integration
+
+# Change on 2025-08-11 11:56:09: docs: Clarify federated averaging algorithm in README
