@@ -481,3 +481,5 @@ class FedAvg:
 # Change on 2025-08-08 17:47:14: fix: Correct synchronization issues in federated rounds
 
 # Change on 2025-08-14 12:59:41: refactor: Modularize client-side training logic
+
+# Change on 2025-08-15 16:58:08: docs: Provide detailed examples for custom model integration
