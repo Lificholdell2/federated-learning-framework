@@ -640,3 +640,5 @@ if __name__ == "__main__":
 # Change on 2025-08-15 17:36:43: docs: Provide detailed examples for custom model integration
 
 # Change on 2025-08-18 12:45:44: docs: Clarify federated averaging algorithm in README
+
+# Change on 2025-08-19 17:24:37: feat: Introduce differential privacy mechanisms for client data
