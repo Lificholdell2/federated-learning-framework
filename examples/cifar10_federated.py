@@ -541,3 +541,5 @@ if __name__ == "__main__":
 # Change on 2025-08-19 10:21:29: refactor: Modularize client-side training logic
 
 # Change on 2025-08-19 09:09:26: docs: Provide detailed examples for custom model integration
+
+# Change on 2025-08-21 11:01:50: chore: Update TensorFlow Federated dependencies
