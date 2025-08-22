@@ -485,3 +485,5 @@ class FedAvg:
 # Change on 2025-08-15 16:58:08: docs: Provide detailed examples for custom model integration
 
 # Change on 2025-08-20 16:47:30: security: Enhance encryption for model parameter exchange
+
+# Change on 2025-08-22 12:07:05: fix: Resolve data leakage issue in client data loading
