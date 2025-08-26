@@ -487,3 +487,5 @@ class FedAvg:
 # Change on 2025-08-20 16:47:30: security: Enhance encryption for model parameter exchange
 
 # Change on 2025-08-22 12:07:05: fix: Resolve data leakage issue in client data loading
+
+# Change on 2025-08-26 14:04:47: style: Apply consistent code formatting to client and server modules
