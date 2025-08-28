@@ -646,3 +646,5 @@ if __name__ == "__main__":
 # Change on 2025-08-20 17:34:53: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2025-08-26 11:24:46: docs: Provide detailed examples for custom model integration
+
+# Change on 2025-08-28 09:05:23: refactor: Optimize communication overhead between server and clients
