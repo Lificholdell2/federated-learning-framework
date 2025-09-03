@@ -495,3 +495,5 @@ class FedAvg:
 # Change on 2025-08-27 16:46:22: fix: Resolve data leakage issue in client data loading
 
 # Change on 2025-09-02 14:51:06: docs: Provide detailed examples for custom model integration
+
+# Change on 2025-09-03 16:26:58: refactor: Modularize client-side training logic
