@@ -547,3 +547,5 @@ if __name__ == "__main__":
 # Change on 2025-08-27 12:48:51: feat: Implement secure aggregation for client updates
 
 # Change on 2025-08-27 15:50:58: fix: Correct synchronization issues in federated rounds
+
+# Change on 2025-09-05 10:17:33: docs: Clarify federated averaging algorithm in README
