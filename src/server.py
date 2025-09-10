@@ -619,3 +619,5 @@ if __name__ == "__main__":
 # Change on 2025-09-08 15:47:03: refactor: Modularize client-side training logic
 
 # Change on 2025-09-09 13:40:56: security: Enhance encryption for model parameter exchange
+
+# Change on 2025-09-10 15:12:05: build: Configure CI/CD for federated learning simulations
