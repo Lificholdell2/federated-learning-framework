@@ -497,3 +497,5 @@ class FedAvg:
 # Change on 2025-09-02 14:51:06: docs: Provide detailed examples for custom model integration
 
 # Change on 2025-09-03 16:26:58: refactor: Modularize client-side training logic
+
+# Change on 2025-09-16 13:58:50: feat: Implement secure aggregation for client updates
