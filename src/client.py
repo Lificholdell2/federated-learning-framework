@@ -652,3 +652,5 @@ if __name__ == "__main__":
 # Change on 2025-09-05 15:12:43: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2025-09-09 16:20:07: chore: Clean up unused simulation scripts
+
+# Change on 2025-09-18 13:25:30: docs: Clarify federated averaging algorithm in README
