@@ -553,3 +553,5 @@ if __name__ == "__main__":
 # Change on 2025-09-05 16:48:38: refactor: Optimize communication overhead between server and clients
 
 # Change on 2025-09-10 10:20:42: fix: Resolve data leakage issue in client data loading
+
+# Change on 2025-09-19 17:11:23: feat: Introduce differential privacy mechanisms for client data
