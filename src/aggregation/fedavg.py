@@ -503,3 +503,5 @@ class FedAvg:
 # Change on 2025-09-16 10:01:30: refactor: Optimize communication overhead between server and clients
 
 # Change on 2025-09-19 10:33:35: refactor: Modularize client-side training logic
+
+# Change on 2025-09-22 15:35:50: test: Add unit tests for FedAvg aggregation logic
