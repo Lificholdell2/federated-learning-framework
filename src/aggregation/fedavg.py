@@ -505,3 +505,5 @@ class FedAvg:
 # Change on 2025-09-19 10:33:35: refactor: Modularize client-side training logic
 
 # Change on 2025-09-22 15:35:50: test: Add unit tests for FedAvg aggregation logic
+
+# Change on 2025-09-26 15:59:02: chore: Update TensorFlow Federated dependencies
