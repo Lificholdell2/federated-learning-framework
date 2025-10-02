@@ -511,3 +511,5 @@ class FedAvg:
 # Change on 2025-09-30 15:12:06: chore: Update TensorFlow Federated dependencies
 
 # Change on 2025-10-01 12:37:30: docs: Clarify federated averaging algorithm in README
+
+# Change on 2025-10-02 09:26:45: docs: Provide detailed examples for custom model integration
