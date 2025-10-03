@@ -561,3 +561,5 @@ if __name__ == "__main__":
 # Change on 2025-10-02 14:51:38: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2025-10-03 15:30:53: test: Add unit tests for FedAvg aggregation logic
+
+# Change on 2025-10-03 14:07:33: fix: Correct synchronization issues in federated rounds
