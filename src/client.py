@@ -660,3 +660,5 @@ if __name__ == "__main__":
 # Change on 2025-10-03 13:56:26: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2025-10-06 15:56:01: style: Apply consistent code formatting to client and server modules
+
+# Change on 2025-10-08 13:12:48: docs: Clarify federated averaging algorithm in README
