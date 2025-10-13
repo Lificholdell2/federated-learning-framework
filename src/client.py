@@ -664,3 +664,5 @@ if __name__ == "__main__":
 # Change on 2025-10-08 13:12:48: docs: Clarify federated averaging algorithm in README
 
 # Change on 2025-10-13 10:46:35: refactor: Optimize communication overhead between server and clients
+
+# Change on 2025-10-13 17:49:54: fix: Correct synchronization issues in federated rounds
