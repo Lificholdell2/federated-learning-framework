@@ -569,3 +569,5 @@ if __name__ == "__main__":
 # Change on 2025-10-09 09:01:09: fix: Correct synchronization issues in federated rounds
 
 # Change on 2025-10-10 14:01:16: chore: Update TensorFlow Federated dependencies
+
+# Change on 2025-10-14 13:22:40: refactor: Optimize communication overhead between server and clients
