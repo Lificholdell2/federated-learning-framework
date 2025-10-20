@@ -513,3 +513,5 @@ class FedAvg:
 # Change on 2025-10-01 12:37:30: docs: Clarify federated averaging algorithm in README
 
 # Change on 2025-10-02 09:26:45: docs: Provide detailed examples for custom model integration
+
+# Change on 2025-10-20 16:45:00: chore: Clean up unused simulation scripts
