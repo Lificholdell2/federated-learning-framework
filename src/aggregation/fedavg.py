@@ -517,3 +517,5 @@ class FedAvg:
 # Change on 2025-10-20 16:45:00: chore: Clean up unused simulation scripts
 
 # Change on 2025-10-23 12:30:04: refactor: Optimize communication overhead between server and clients
+
+# Change on 2025-10-23 17:54:38: chore: Clean up unused simulation scripts
