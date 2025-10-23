@@ -519,3 +519,5 @@ class FedAvg:
 # Change on 2025-10-23 12:30:04: refactor: Optimize communication overhead between server and clients
 
 # Change on 2025-10-23 17:54:38: chore: Clean up unused simulation scripts
+
+# Change on 2025-10-23 17:34:03: docs: Provide detailed examples for custom model integration
