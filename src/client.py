@@ -668,3 +668,5 @@ if __name__ == "__main__":
 # Change on 2025-10-13 17:49:54: fix: Correct synchronization issues in federated rounds
 
 # Change on 2025-11-03 11:06:13: refactor: Modularize client-side training logic
+
+# Change on 2025-11-06 17:54:24: refactor: Modularize client-side training logic
