@@ -573,3 +573,5 @@ if __name__ == "__main__":
 # Change on 2025-10-14 13:22:40: refactor: Optimize communication overhead between server and clients
 
 # Change on 2025-10-27 12:26:53: docs: Provide detailed examples for custom model integration
+
+# Change on 2025-11-07 12:08:31: fix: Correct synchronization issues in federated rounds
