@@ -575,3 +575,5 @@ if __name__ == "__main__":
 # Change on 2025-10-27 12:26:53: docs: Provide detailed examples for custom model integration
 
 # Change on 2025-11-07 12:08:31: fix: Correct synchronization issues in federated rounds
+
+# Change on 2025-11-07 09:38:57: build: Configure CI/CD for federated learning simulations
