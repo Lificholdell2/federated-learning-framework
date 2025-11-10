@@ -641,3 +641,5 @@ if __name__ == "__main__":
 # Change on 2025-10-14 13:53:04: feat: Implement secure aggregation for client updates
 
 # Change on 2025-11-03 09:42:01: chore: Update TensorFlow Federated dependencies
+
+# Change on 2025-11-10 16:31:09: chore: Clean up unused simulation scripts
