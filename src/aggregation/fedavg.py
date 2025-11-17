@@ -525,3 +525,5 @@ class FedAvg:
 # Change on 2025-11-06 16:10:38: security: Enhance encryption for model parameter exchange
 
 # Change on 2025-11-10 09:08:41: style: Apply consistent code formatting to client and server modules
+
+# Change on 2025-11-17 17:22:03: refactor: Modularize client-side training logic
