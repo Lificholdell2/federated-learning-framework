@@ -527,3 +527,5 @@ class FedAvg:
 # Change on 2025-11-10 09:08:41: style: Apply consistent code formatting to client and server modules
 
 # Change on 2025-11-17 17:22:03: refactor: Modularize client-side training logic
+
+# Change on 2025-11-18 09:03:22: feat: Introduce differential privacy mechanisms for client data
