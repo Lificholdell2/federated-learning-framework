@@ -585,3 +585,5 @@ if __name__ == "__main__":
 # Change on 2025-11-17 09:59:57: test: Add unit tests for FedAvg aggregation logic
 
 # Change on 2025-11-20 15:31:57: refactor: Modularize client-side training logic
+
+# Change on 2025-11-24 15:54:01: style: Apply consistent code formatting to client and server modules
