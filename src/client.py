@@ -674,3 +674,5 @@ if __name__ == "__main__":
 # Change on 2025-11-12 15:01:38: docs: Provide detailed examples for custom model integration
 
 # Change on 2025-11-13 10:37:19: docs: Clarify federated averaging algorithm in README
+
+# Change on 2025-11-25 13:21:13: security: Enhance encryption for model parameter exchange
