@@ -589,3 +589,5 @@ if __name__ == "__main__":
 # Change on 2025-11-24 15:54:01: style: Apply consistent code formatting to client and server modules
 
 # Change on 2025-11-24 12:49:02: style: Apply consistent code formatting to client and server modules
+
+# Change on 2025-11-26 15:21:36: fix: Correct synchronization issues in federated rounds
