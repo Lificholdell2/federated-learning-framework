@@ -595,3 +595,5 @@ if __name__ == "__main__":
 # Change on 2025-11-26 15:33:44: chore: Update TensorFlow Federated dependencies
 
 # Change on 2025-11-27 14:51:35: security: Enhance encryption for model parameter exchange
+
+# Change on 2025-12-01 12:21:42: chore: Clean up unused simulation scripts
