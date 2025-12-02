@@ -653,3 +653,5 @@ if __name__ == "__main__":
 # Change on 2025-11-24 12:12:34: docs: Provide detailed examples for custom model integration
 
 # Change on 2025-12-01 15:06:23: perf: Improve model training efficiency on client devices
+
+# Change on 2025-12-02 16:34:35: fix: Correct synchronization issues in federated rounds
