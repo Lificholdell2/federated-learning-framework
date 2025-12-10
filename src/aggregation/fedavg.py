@@ -533,3 +533,5 @@ class FedAvg:
 # Change on 2025-11-19 11:45:49: fix: Resolve data leakage issue in client data loading
 
 # Change on 2025-12-04 12:52:00: refactor: Optimize communication overhead between server and clients
+
+# Change on 2025-12-10 09:57:40: feat: Introduce differential privacy mechanisms for client data
