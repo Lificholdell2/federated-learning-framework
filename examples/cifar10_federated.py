@@ -601,3 +601,5 @@ if __name__ == "__main__":
 # Change on 2025-12-01 14:25:29: refactor: Optimize communication overhead between server and clients
 
 # Change on 2025-12-12 14:29:02: docs: Clarify federated averaging algorithm in README
+
+# Change on 2025-12-12 13:07:19: build: Configure CI/CD for federated learning simulations
