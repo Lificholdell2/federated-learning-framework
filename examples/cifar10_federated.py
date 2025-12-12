@@ -599,3 +599,5 @@ if __name__ == "__main__":
 # Change on 2025-12-01 12:21:42: chore: Clean up unused simulation scripts
 
 # Change on 2025-12-01 14:25:29: refactor: Optimize communication overhead between server and clients
+
+# Change on 2025-12-12 14:29:02: docs: Clarify federated averaging algorithm in README
