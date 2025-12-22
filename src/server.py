@@ -657,3 +657,5 @@ if __name__ == "__main__":
 # Change on 2025-12-02 16:34:35: fix: Correct synchronization issues in federated rounds
 
 # Change on 2025-12-11 11:03:53: perf: Improve model training efficiency on client devices
+
+# Change on 2025-12-22 14:11:48: chore: Clean up unused simulation scripts
