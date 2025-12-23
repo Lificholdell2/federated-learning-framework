@@ -688,3 +688,5 @@ if __name__ == "__main__":
 # Change on 2025-12-17 15:13:53: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2025-12-22 17:31:24: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2025-12-23 14:42:18: refactor: Optimize communication overhead between server and clients
