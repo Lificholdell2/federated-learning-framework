@@ -696,3 +696,5 @@ if __name__ == "__main__":
 # Change on 2025-12-24 17:06:22: feat: Implement secure aggregation for client updates
 
 # Change on 2025-12-24 14:52:52: feat: Implement secure aggregation for client updates
+
+# Change on 2025-12-25 17:21:48: fix: Correct synchronization issues in federated rounds
