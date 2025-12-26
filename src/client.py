@@ -700,3 +700,5 @@ if __name__ == "__main__":
 # Change on 2025-12-25 17:21:48: fix: Correct synchronization issues in federated rounds
 
 # Change on 2025-12-26 11:50:57: chore: Clean up unused simulation scripts
+
+# Change on 2025-12-26 11:06:57: fix: Correct synchronization issues in federated rounds
