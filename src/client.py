@@ -698,3 +698,5 @@ if __name__ == "__main__":
 # Change on 2025-12-24 14:52:52: feat: Implement secure aggregation for client updates
 
 # Change on 2025-12-25 17:21:48: fix: Correct synchronization issues in federated rounds
+
+# Change on 2025-12-26 11:50:57: chore: Clean up unused simulation scripts
