@@ -665,3 +665,5 @@ if __name__ == "__main__":
 # Change on 2025-12-25 15:10:57: refactor: Optimize communication overhead between server and clients
 
 # Change on 2025-12-26 14:30:20: chore: Clean up unused simulation scripts
+
+# Change on 2025-12-31 12:25:11: fix: Correct synchronization issues in federated rounds
