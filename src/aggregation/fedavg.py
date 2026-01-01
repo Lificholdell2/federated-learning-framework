@@ -537,3 +537,5 @@ class FedAvg:
 # Change on 2025-12-10 09:57:40: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2025-12-24 10:59:48: refactor: Optimize communication overhead between server and clients
+
+# Change on 2026-01-01 14:26:03: feat: Implement secure aggregation for client updates
