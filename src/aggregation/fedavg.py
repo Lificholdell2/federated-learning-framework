@@ -541,3 +541,5 @@ class FedAvg:
 # Change on 2026-01-01 14:26:03: feat: Implement secure aggregation for client updates
 
 # Change on 2026-01-01 14:58:02: docs: Clarify federated averaging algorithm in README
+
+# Change on 2026-01-06 12:36:40: build: Configure CI/CD for federated learning simulations
