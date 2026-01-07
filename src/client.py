@@ -706,3 +706,5 @@ if __name__ == "__main__":
 # Change on 2025-12-31 10:08:55: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2026-01-07 10:00:14: security: Enhance encryption for model parameter exchange
+
+# Change on 2026-01-07 10:10:04: docs: Clarify federated averaging algorithm in README
