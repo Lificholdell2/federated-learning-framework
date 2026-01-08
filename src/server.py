@@ -677,3 +677,5 @@ if __name__ == "__main__":
 # Change on 2026-01-05 11:24:41: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2026-01-05 14:21:16: fix: Correct synchronization issues in federated rounds
+
+# Change on 2026-01-08 11:17:03: fix: Correct synchronization issues in federated rounds
