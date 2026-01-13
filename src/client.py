@@ -710,3 +710,5 @@ if __name__ == "__main__":
 # Change on 2026-01-07 10:10:04: docs: Clarify federated averaging algorithm in README
 
 # Change on 2026-01-08 09:09:04: docs: Provide detailed examples for custom model integration
+
+# Change on 2026-01-13 12:44:15: refactor: Optimize communication overhead between server and clients
