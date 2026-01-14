@@ -543,3 +543,5 @@ class FedAvg:
 # Change on 2026-01-01 14:58:02: docs: Clarify federated averaging algorithm in README
 
 # Change on 2026-01-06 12:36:40: build: Configure CI/CD for federated learning simulations
+
+# Change on 2026-01-14 10:16:53: docs: Provide detailed examples for custom model integration
