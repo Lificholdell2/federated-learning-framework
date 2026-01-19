@@ -547,3 +547,5 @@ class FedAvg:
 # Change on 2026-01-14 10:16:53: docs: Provide detailed examples for custom model integration
 
 # Change on 2026-01-16 10:54:34: docs: Clarify federated averaging algorithm in README
+
+# Change on 2026-01-19 17:36:32: refactor: Optimize communication overhead between server and clients
