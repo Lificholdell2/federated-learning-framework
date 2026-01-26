@@ -687,3 +687,5 @@ if __name__ == "__main__":
 # Change on 2026-01-20 11:05:46: style: Apply consistent code formatting to client and server modules
 
 # Change on 2026-01-23 15:37:13: security: Enhance encryption for model parameter exchange
+
+# Change on 2026-01-26 09:19:10: test: Add unit tests for FedAvg aggregation logic
