@@ -551,3 +551,5 @@ class FedAvg:
 # Change on 2026-01-19 17:36:32: refactor: Optimize communication overhead between server and clients
 
 # Change on 2026-01-28 09:05:49: style: Apply consistent code formatting to client and server modules
+
+# Change on 2026-02-02 10:51:55: refactor: Modularize client-side training logic
