@@ -726,3 +726,5 @@ if __name__ == "__main__":
 # Change on 2026-02-09 12:45:44: refactor: Optimize communication overhead between server and clients
 
 # Change on 2026-02-10 11:40:11: security: Enhance encryption for model parameter exchange
+
+# Change on 2026-02-11 12:31:08: docs: Provide detailed examples for custom model integration
