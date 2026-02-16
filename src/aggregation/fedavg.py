@@ -559,3 +559,5 @@ class FedAvg:
 # Change on 2026-02-09 15:38:20: refactor: Optimize communication overhead between server and clients
 
 # Change on 2026-02-16 10:39:34: perf: Improve model training efficiency on client devices
+
+# Change on 2026-02-16 14:03:35: chore: Clean up unused simulation scripts
