@@ -561,3 +561,5 @@ class FedAvg:
 # Change on 2026-02-16 10:39:34: perf: Improve model training efficiency on client devices
 
 # Change on 2026-02-16 14:03:35: chore: Clean up unused simulation scripts
+
+# Change on 2026-02-18 13:47:33: chore: Update TensorFlow Federated dependencies
