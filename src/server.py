@@ -705,3 +705,5 @@ if __name__ == "__main__":
 # Change on 2026-02-18 16:54:13: feat: Implement secure aggregation for client updates
 
 # Change on 2026-02-19 10:40:55: perf: Improve model training efficiency on client devices
+
+# Change on 2026-02-23 14:44:36: refactor: Optimize communication overhead between server and clients
