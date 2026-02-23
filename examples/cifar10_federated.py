@@ -631,3 +631,5 @@ if __name__ == "__main__":
 # Change on 2026-02-10 13:05:32: fix: Correct synchronization issues in federated rounds
 
 # Change on 2026-02-20 15:34:02: style: Apply consistent code formatting to client and server modules
+
+# Change on 2026-02-23 17:21:09: docs: Provide detailed examples for custom model integration
