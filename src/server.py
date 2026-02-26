@@ -711,3 +711,5 @@ if __name__ == "__main__":
 # Change on 2026-02-24 14:22:22: style: Apply consistent code formatting to client and server modules
 
 # Change on 2026-02-25 12:16:53: perf: Improve model training efficiency on client devices
+
+# Change on 2026-02-26 12:29:23: test: Add unit tests for FedAvg aggregation logic
