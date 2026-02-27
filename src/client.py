@@ -738,3 +738,5 @@ if __name__ == "__main__":
 # Change on 2026-02-26 11:56:39: refactor: Optimize communication overhead between server and clients
 
 # Change on 2026-02-27 14:41:12: fix: Resolve data leakage issue in client data loading
+
+# Change on 2026-02-27 11:14:03: docs: Clarify federated averaging algorithm in README
