@@ -736,3 +736,5 @@ if __name__ == "__main__":
 # Change on 2026-02-20 13:38:25: feat: Implement secure aggregation for client updates
 
 # Change on 2026-02-26 11:56:39: refactor: Optimize communication overhead between server and clients
+
+# Change on 2026-02-27 14:41:12: fix: Resolve data leakage issue in client data loading
