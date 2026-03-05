@@ -746,3 +746,5 @@ if __name__ == "__main__":
 # Change on 2026-03-03 15:16:37: perf: Improve model training efficiency on client devices
 
 # Change on 2026-03-05 12:13:54: feat: Implement secure aggregation for client updates
+
+# Change on 2026-03-05 11:13:13: docs: Clarify federated averaging algorithm in README
