@@ -567,3 +567,5 @@ class FedAvg:
 # Change on 2026-02-18 13:14:55: security: Enhance encryption for model parameter exchange
 
 # Change on 2026-02-20 10:36:05: chore: Update TensorFlow Federated dependencies
+
+# Change on 2026-03-11 15:31:34: feat: Implement secure aggregation for client updates
