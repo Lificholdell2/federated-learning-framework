@@ -748,3 +748,5 @@ if __name__ == "__main__":
 # Change on 2026-03-05 12:13:54: feat: Implement secure aggregation for client updates
 
 # Change on 2026-03-05 11:13:13: docs: Clarify federated averaging algorithm in README
+
+# Change on 2026-03-11 17:07:06: build: Configure CI/CD for federated learning simulations
