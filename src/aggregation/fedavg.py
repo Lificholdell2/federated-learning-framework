@@ -571,3 +571,5 @@ class FedAvg:
 # Change on 2026-03-11 15:31:34: feat: Implement secure aggregation for client updates
 
 # Change on 2026-03-12 17:00:40: security: Enhance encryption for model parameter exchange
+
+# Change on 2026-03-12 15:52:33: chore: Clean up unused simulation scripts
