@@ -635,3 +635,5 @@ if __name__ == "__main__":
 # Change on 2026-02-23 17:21:09: docs: Provide detailed examples for custom model integration
 
 # Change on 2026-03-09 09:19:16: security: Enhance encryption for model parameter exchange
+
+# Change on 2026-03-12 13:13:11: refactor: Modularize client-side training logic
