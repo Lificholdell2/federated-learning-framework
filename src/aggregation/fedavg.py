@@ -573,3 +573,5 @@ class FedAvg:
 # Change on 2026-03-12 17:00:40: security: Enhance encryption for model parameter exchange
 
 # Change on 2026-03-12 15:52:33: chore: Clean up unused simulation scripts
+
+# Change on 2026-03-16 11:07:05: docs: Clarify federated averaging algorithm in README
