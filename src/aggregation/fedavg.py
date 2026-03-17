@@ -575,3 +575,5 @@ class FedAvg:
 # Change on 2026-03-12 15:52:33: chore: Clean up unused simulation scripts
 
 # Change on 2026-03-16 11:07:05: docs: Clarify federated averaging algorithm in README
+
+# Change on 2026-03-17 17:10:21: feat: Implement secure aggregation for client updates
