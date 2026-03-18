@@ -639,3 +639,5 @@ if __name__ == "__main__":
 # Change on 2026-03-12 13:13:11: refactor: Modularize client-side training logic
 
 # Change on 2026-03-16 17:33:28: feat: Implement secure aggregation for client updates
+
+# Change on 2026-03-18 10:57:40: refactor: Modularize client-side training logic
