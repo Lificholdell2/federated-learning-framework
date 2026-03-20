@@ -643,3 +643,5 @@ if __name__ == "__main__":
 # Change on 2026-03-18 10:57:40: refactor: Modularize client-side training logic
 
 # Change on 2026-03-19 17:00:43: security: Enhance encryption for model parameter exchange
+
+# Change on 2026-03-20 10:48:31: style: Apply consistent code formatting to client and server modules
