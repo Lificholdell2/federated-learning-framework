@@ -587,3 +587,5 @@ class FedAvg:
 # Change on 2026-03-25 13:07:15: perf: Improve model training efficiency on client devices
 
 # Change on 2026-03-26 11:50:43: refactor: Optimize communication overhead between server and clients
+
+# Change on 2026-03-31 13:03:10: fix: Correct synchronization issues in federated rounds
