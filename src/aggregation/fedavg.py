@@ -593,3 +593,5 @@ class FedAvg:
 # Change on 2026-04-01 17:26:29: style: Apply consistent code formatting to client and server modules
 
 # Change on 2026-04-02 14:57:08: feat: Introduce differential privacy mechanisms for client data
+
+# Change on 2026-04-06 11:29:10: fix: Resolve data leakage issue in client data loading
