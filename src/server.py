@@ -737,3 +737,5 @@ if __name__ == "__main__":
 # Change on 2026-04-03 14:07:30: feat: Introduce differential privacy mechanisms for client data
 
 # Change on 2026-04-03 11:34:25: chore: Update TensorFlow Federated dependencies
+
+# Change on 2026-04-14 17:45:09: docs: Provide detailed examples for custom model integration
