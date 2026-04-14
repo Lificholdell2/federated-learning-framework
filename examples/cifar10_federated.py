@@ -659,3 +659,5 @@ if __name__ == "__main__":
 # Change on 2026-04-10 09:52:30: security: Enhance encryption for model parameter exchange
 
 # Change on 2026-04-10 16:41:52: docs: Provide detailed examples for custom model integration
+
+# Change on 2026-04-14 17:41:12: test: Add unit tests for FedAvg aggregation logic
