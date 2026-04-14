@@ -1,0 +1,19 @@
+import tensorflow as tf
+
+class FedAvg:
+    def aggregate(self, client_weights):
+        if not client_weights:
+            return None
+
+        # Initialize aggregated weights with the first client's weights
+        aggregated_weights = [tf.zeros_like(w) for w in client_weights[0]]
+
+        # Sum up weights from all clients
+        for client_w in client_weights:
+            for i, w in enumerate(client_w):
+                aggregated_weights[i] += w
+
+        # Average the weights
+        aggregated_weights = [w / len(client_weights) for w in aggregated_weights]
+
+        return aggregated_weights

@@ -1,0 +1,33 @@
+import tensorflow as tf
+from src.server import Server
+from src.client import Client
+
+# Suppress TensorFlow warnings
+tf.compat.v1.logging.set_verbosity(tf.compat.v1.logging.ERROR)
+
+# Configuration
+NUM_CLIENTS = 10
+NUM_ROUNDS = 5
+EPOCHS_PER_ROUND = 1
+
+def main():
+    print("Starting Federated Learning Simulation...")
+
+    # Initialize server
+    server = Server(num_clients=NUM_CLIENTS)
+
+    # Initialize clients
+    clients = []
+    for i in range(NUM_CLIENTS):
+        # In a real scenario, data_path would point to actual client data
+        clients.append(Client(client_id=i, data_path=f"data/client_{i}"))
+
+    # Start federated training
+    server.start_training(clients, num_rounds=NUM_ROUNDS, epochs_per_round=EPOCHS_PER_ROUND)
+
+    # Evaluate the global model
+    accuracy = server.evaluate_global_model()
+    print(f"\nFederated training complete. Global model accuracy: {accuracy:.4f}")
+
+if __name__ == "__main__":
+    main()

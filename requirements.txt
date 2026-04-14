@@ -1,0 +1,4 @@
+tensorflow-federated>=0.20.0
+tensorflow>=2.0.0
+numpy>=1.19.0
+pandas>=1.2.0
